@@ -319,7 +319,7 @@ details.hl{background:var(--tint)}
 </section>
 
 <style>
-.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .cc{padding:22px;border:1px solid var(--line)}
 .cc h3{font-size:18px}
 .cc .en{font-size:13px;margin:0 0 14px}
@@ -327,7 +327,7 @@ details.hl{background:var(--tint)}
 .cc dt{font-size:13px;color:var(--mute)}
 .cc dd{margin:0;font-size:16px;font-weight:500;overflow-wrap:anywhere}
 .cc dd a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
-.cc.hot{background:var(--tint);border:0;border-top:4px solid var(--blue)}
+.cc.pc{background:var(--tint);border:0;border-top:4px solid var(--blue)}
 @media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
 .more{margin-top:40px}
 .more h3{font-size:20px;margin-bottom:10px}
@@ -338,9 +338,9 @@ details.hl{background:var(--tint)}
 <section class="s" id="contact">
   <div class="sh"><h2>聯絡與申訴<span class="en">Contact and complaints</span></h2><p>研究參與者對研究有疑問、認為權益受損或欲撤回同意，均可直接聯絡審查會。審查會將保密處理，並由主任委員督導後續處置。</p></div>
   <div class="ct">
-    <div class="cc hot"><h3>研究參與者諮詢與申訴</h3><span class="en">For research participants</span><dl><dt>申訴專線</dt><dd>申請中，開通後公告</dd><dt>目前請以</dt><dd>電話或電子郵件聯絡行政窗口，主旨註明「研究對象申訴」</dd></dl></div>
+    <div class="cc pc"><h3>研究參與者諮詢與申訴</h3><span class="en">For research participants</span><dl><dt>申訴專線</dt><dd>申請中，開通後公告</dd><dt>目前請以</dt><dd>電子郵件聯絡行政窗口，主旨註明「研究對象申訴」</dd></dl></div>
     <div class="cc"><h3>行政窗口</h3><span class="en">Secretariat</span><dl><dt>執行秘書</dt><dd>張育通</dd><dt>電子郵件</dt><dd><a href="mailto:admin@twparamedicine.org">admin@twparamedicine.org</a></dd></dl></div>
-    <div class="cc"><h3>通訊地址</h3><span class="en">Postal address</span><dl><dt>社團法人台灣醫療救護學會</dt><dd>251 新北市淡水區新市二路二段46號13樓</dd><dt>主任委員</dt><dd>連群</dd></dl></div>
+    
   </div>
   <div class="more"><h3>延伸資源<span class="en" style="display:inline;margin-inline-start:8px;font-size:14px">Explore more</span></h3>
     <a class="sys" href="#">TSP-IRB 線上倫理審查系統</a>
@@ -491,7 +491,7 @@ post.forEach(s=>idx.push({k:'流程',t:s[0],s:s[1],x:'核准後',a:go('flow')}))
 M.forEach(m=>idx.push({k:'委員',t:`${m[1]}（${m[5]}）`,s:m[3],x:'委員 名單',a:go('members')}));
 scope.forEach(c=>idx.push({k:'範圍',t:c[1],s:c[3],x:'受理 範圍 可以送 社會科學 行為科學 教育 介入 問卷 訪談',a:go('scope')}));
 idx.push({k:'範圍',t:'不受理：人體試驗、藥品及醫材臨床試驗',s:'請送具人體試驗審查資格之醫療機構審查會',x:'不受理 臨床試驗 藥品 醫材',a:go('scope')});
-idx.push({k:'聯絡',t:'研究參與者諮詢與申訴',s:'申訴專線申請中，目前請以電話或 Email 聯絡行政窗口',x:'申訴 撤回同意 抱怨 參與者 受試者 電話 email',a:go('contact')});
+idx.push({k:'聯絡',t:'研究參與者諮詢與申訴',s:'申訴專線申請中，目前請以電子郵件聯絡行政窗口',x:'申訴 撤回同意 抱怨 參與者 受試者 email 電子郵件',a:go('contact')});
 idx.push({k:'時程',t:'設立與查核時程：何時開始受理送審',s:'預計 116 年 5 月申請查核，8–10 月接受查核，最快 116 年 12 月公告結果後開始受理',x:'時程 查核 訪查 醫策會 開始受理 什麼時候 何時 送審 時間',a:go('timeline')});
 idx.push({k:'系統',t:'前往線上送審系統',s:'註冊、填寫、簽署、繳費、查進度',x:'登入 註冊 送審 進度 系統 申請',a:()=>window.open(SYSTEM_URL,'_blank','noopener')});
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
