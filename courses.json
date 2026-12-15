@@ -1,0 +1,123 @@
+{
+  "updated": "2026-12-15",
+  "note": "課程資訊整理自各主辦單位公告，實際內容、費用與名額以主辦單位網頁為準。各單位核發之時數證明是否採認，請先向送審之審查會確認。",
+  "scheduled": [
+    {
+      "date": "2027-01-10",
+      "time": "08:30–16:30",
+      "title": "人體試驗研究倫理課程－一般 GCP",
+      "org": "國泰綜合醫院人體試驗審查委員會",
+      "type": "GCP",
+      "mode": "實體＋視訊",
+      "place": "臺北市大安區（國泰人壽大樓 B1）／Webex",
+      "hours": "6＋2 小時",
+      "deadline": "2027-01-05",
+      "fee": "",
+      "url": "https://www.beclass.com/rid=315295f6b20ae6c48fad"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "08:30–16:00",
+      "title": "人體試驗研究倫理講習班～GCP",
+      "org": "財團法人醫學研究倫理基金會",
+      "type": "GCP",
+      "mode": "視訊",
+      "place": "Google Meet",
+      "hours": "6＋2 小時",
+      "deadline": "2027-01-11",
+      "fee": "NT$1,000",
+      "url": "https://mref.org.tw/2026/12/04/116-1-16-%E4%BA%BA%E9%AB%94%E8%A9%A6%E9%A9%97%E7%A0%94%E7%A9%B6%E5%80%AB%E7%90%86%E8%AC%9B%E7%BF%92%E7%8F%ADgcp/"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "08:30–16:00",
+      "title": "人體試驗研究倫理講習班～GCP（耕莘醫院場）",
+      "org": "耕莘醫院、財團法人醫學研究倫理基金會",
+      "type": "GCP",
+      "mode": "視訊",
+      "place": "Google Meet",
+      "hours": "6＋2 小時",
+      "deadline": "2027-01-18",
+      "fee": "NT$1,000",
+      "url": "https://mref.org.tw/2026/12/04/116-1-23-%E6%98%9F%E6%9C%9F%E5%85%AD-%E4%BA%BA%E9%AB%94%E8%A9%A6%E9%A9%97%E7%A0%94%E7%A9%B6%E5%80%AB%E7%90%86%E8%AC%9B%E7%BF%92%E7%8F%ADgcp/"
+    },
+    {
+      "date": "2027-03-06",
+      "time": "08:30–12:30",
+      "title": "性別差異分析、研究倫理與受試者保護訓練課程",
+      "org": "中國醫藥大學附設醫院臨床試驗中心",
+      "type": "研究倫理",
+      "mode": "視訊",
+      "place": "線上同步",
+      "hours": "4 小時",
+      "deadline": "",
+      "fee": "",
+      "gender": true,
+      "url": "https://edu.cmuhctc.tw/activity-page/1/937"
+    }
+  ],
+  "online": [
+    {
+      "title": "臺灣學術倫理教育資源中心 線上課程",
+      "org": "教育部",
+      "type": "研究倫理",
+      "hours": "每單元約 20 分鐘",
+      "fee": "免費",
+      "desc": "研究倫理、學術倫理單元課程；多數審查會只採認指定單元，證書請標示所修單元。",
+      "url": "https://ethics.moe.edu.tw/"
+    },
+    {
+      "title": "臨床試驗專業線上課程",
+      "org": "中國醫藥大學附設醫院臨床試驗中心",
+      "type": "GCP",
+      "hours": "每堂 2 小時",
+      "fee": "每堂 NT$420",
+      "desc": "ICH-GCP 與國內法規、受試者招募與知情同意、品質稽核、研究倫理等主題。",
+      "url": "https://edu.cmuhctc.tw/online-course"
+    },
+    {
+      "title": "歷年精選 GCP 線上課程",
+      "org": "中山醫學大學附設醫院",
+      "type": "GCP",
+      "hours": "每堂 1 小時",
+      "fee": "見報名頁",
+      "desc": "可隨時上課；證明以中山附醫 IRB 用途為主，他院是否採認請先確認。",
+      "url": "https://web.csh.org.tw/web/222040-2/?page_id=195"
+    },
+    {
+      "title": "ICH GCP E6(R3) Training",
+      "org": "The Global Health Network",
+      "type": "GCP",
+      "hours": "自學",
+      "fee": "免費",
+      "desc": "英文；依 ICH E6(R3) 編寫，測驗 80 分以上可取得證書。",
+      "url": "https://globalhealthtrainingcentre.tghn.org/ich-gcp-r3/preface"
+    },
+    {
+      "title": "NIDA Good Clinical Practice",
+      "org": "NIDA Clinical Trials Network",
+      "type": "GCP",
+      "hours": "約 4–6 小時",
+      "fee": "免費",
+      "desc": "英文；已更新為 ICH E6(R3) 版本，自學完成後取得證書。",
+      "url": "https://ctnlibrary.org/2026/04/17/nida-gcp-training-update/"
+    },
+    {
+      "title": "CITI Program",
+      "org": "CITI Program",
+      "type": "研究倫理",
+      "hours": "依模組",
+      "fee": "付費",
+      "desc": "英文；人體研究保護、社會行為科學研究、GCP 等模組，國際常用。",
+      "url": "https://about.citiprogram.org/"
+    }
+  ],
+  "sources": [
+    { "name": "財團法人醫學研究倫理基金會（GCP 講習班）", "url": "https://mref.org.tw/" },
+    { "name": "臺灣大學研發處 近期研究倫理課程彙整", "url": "https://ord.ntu.edu.tw/w/ordntu/EthicsNews_22033014574179265" },
+    { "name": "南區研究倫理聯盟 線上課程（成大）", "url": "https://rec.chass.ncku.edu.tw/" },
+    { "name": "陽明交通大學 人體與行為研究倫理治理中心", "url": "https://irb.nycu.edu.tw/irb/ch/app/news/list?module=headnews&id=1929" },
+    { "name": "中國醫藥大學附設醫院 臨床試驗中心活動", "url": "https://edu.cmuhctc.tw/activity" },
+    { "name": "臺北市立聯合醫院 IRB 課程訊息", "url": "https://tpech.gov.taipei/News_Content.aspx?n=C219D4DEF1A9AB4F&sms=018D05F1FE46A114&s=3DF6BF960C677AAD" }
+  ]
+}

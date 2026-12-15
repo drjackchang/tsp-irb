@@ -41,19 +41,19 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
 .brand small{display:block;font-size:12px;color:var(--mute);line-height:1.3}
 .brand i{width:1px;height:34px;background:var(--line);display:block}
 .links{display:flex;margin-inline-start:auto;height:74px}
-.links a{display:flex;align-items:center;padding:0 13px;font-size:15px;font-weight:700;border-bottom:4px solid transparent;margin-bottom:-1px}
+.links a{display:flex;align-items:center;padding:0 10px;font-size:15px;font-weight:700;white-space:nowrap;border-bottom:4px solid transparent;margin-bottom:-1px}
 .links a:hover,.links a.on{border-bottom-color:var(--blue)}
-.sbtn{display:flex;align-items:center;gap:6px;height:44px;padding:0 10px;border:0;background:transparent;cursor:pointer;font-weight:700;font-size:15px}
+.sbtn{display:flex;align-items:center;gap:6px;white-space:nowrap;flex:none;height:44px;padding:0 10px;border:0;background:transparent;cursor:pointer;font-weight:700;font-size:15px}
 .sbtn:hover{color:var(--blue)}
 .go{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;background:var(--blue);color:#fff;font-weight:700;font-size:15px;flex:none;border:0}
 .go:hover{background:var(--blue-d)}
-@media(max-width:1080px){.links{display:none}.nav .sbtn{margin-inline-start:auto}}
+@media(max-width:1200px){.links{display:none}.nav .sbtn{margin-inline-start:auto}}
 @media(max-width:600px){.util{display:none}.nav .go,.sbtn span{display:none}.brand i,.brand>span:last-child{display:none}.nav .w{min-height:62px}}
 </style>
 <div class="util"><div class="w"><span>社團法人台灣醫療救護學會 Taiwan Society of Paramedicine</span><a href="https://twparamedicine.org">學會官網</a><a href="#contact">聯絡我們</a></div></div>
 <div class="nav"><div class="w">
   <a class="brand" href="#top"><img class="mark" src="img/logo.png" alt="TSP-IRB 人體研究倫理審查委員會 標誌" width="52" height="52"><span><b>TSP-IRB</b><small>台灣醫療救護學會</small></span><i></i><span><b style="font-size:15px">人體研究倫理審查委員會</b><small>Research Ethics Committee</small></span></a>
-  <nav class="links" aria-label="主選單"><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查費用</a><a href="#docs">規章文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a></nav>
+  <nav class="links" aria-label="主選單"><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查費用</a><a href="#training">課程</a><a href="#docs">規章文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a></nav>
   <button class="sbtn" type="button" data-open-search aria-label="搜尋"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>搜尋</span></button>
   <a class="go sys" href="#">線上送審</a>
 </div></div>
@@ -181,7 +181,7 @@ section.s:last-child{border:0;margin-bottom:0}
 .sh p{color:var(--mute);max-width:48em;margin-top:14px}
 </style>
 <div class="w main">
-<aside class="toc" aria-label="本頁內容"><b>本頁內容</b><span class="en">On this page</span><a href="#timeline">設立與查核時程</a><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查類別與費用</a><a href="#docs">規章與文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a><a href="#contact">聯絡與申訴</a><a class="go sys" href="#">前往線上送審</a></aside>
+<aside class="toc" aria-label="本頁內容"><b>本頁內容</b><span class="en">On this page</span><a href="#timeline">設立與查核時程</a><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查類別與費用</a><a href="#training">研究倫理與 GCP 課程</a><a href="#docs">規章與文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a><a href="#contact">聯絡與申訴</a><a class="go sys" href="#">前往線上送審</a></aside>
 <main>
 
 <style>
@@ -251,6 +251,35 @@ section.s:last-child{border:0;margin-bottom:0}
     </div>
     <div id="kinds"></div>
   </div>
+</section>
+
+<style>
+.ctabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.ctabs button{border:1px solid var(--ink);background:var(--bg);padding:0 16px;min-height:40px;cursor:pointer;font-size:14px;font-weight:500}
+.ctabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cl{border-top:2px solid var(--ink)}
+.crs{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.cdt{font:700 15px Inter,sans-serif;line-height:1.3}
+.cdt small{display:block;font-weight:500;font-size:12px;color:var(--mute);margin-top:2px}
+.crs h3{font-size:17px;margin-bottom:3px}
+.crs h3 a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.crs p{font-size:14px;color:var(--mute)}
+.ctag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;margin:6px 6px 0 0;background:var(--alt);color:var(--ink)}
+.ctag.g{background:var(--tint);color:var(--blue)}
+.ctag.s{background:light-dark(#fdf0d5,#3a2e12);color:light-dark(#8a5a00,#f2c66b)}
+.chr{font:700 14px Inter,sans-serif;white-space:nowrap;text-align:end}
+.chr small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+.cnote{font-size:13px;color:var(--mute);margin-top:14px}
+.csrc{margin-top:22px;font-size:14px}
+.csrc a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;margin-inline-end:14px;display:inline-block;padding:3px 0}
+@media(max-width:640px){.crs{grid-template-columns:minmax(0,1fr)}.chr{text-align:start}}
+</style>
+<section class="s" id="training">
+  <div class="sh"><h2>研究倫理與 GCP 課程<span class="en">Research ethics and GCP training</span></h2><p>整理國內外研究倫理與優良臨床試驗規範（GCP）的實體、視訊與線上自學課程，方便研究團隊與委員取得教育訓練時數。每月更新一次。</p></div>
+  <div class="ctabs" id="ctabs" role="group" aria-label="課程類型"><button type="button" data-k="all" aria-pressed="true">全部</button><button type="button" data-k="sch" aria-pressed="false">近期場次</button><button type="button" data-k="onl" aria-pressed="false">線上自學</button><button type="button" data-k="GCP" aria-pressed="false">GCP</button><button type="button" data-k="研究倫理" aria-pressed="false">研究倫理</button></div>
+  <div class="cl" id="clist"><p style="padding:16px 0;color:var(--mute)">課程資料載入中…</p></div>
+  <p class="cnote" id="cnote"></p>
+  <div class="csrc" id="csrc"></div>
 </section>
 
 <style>
@@ -492,6 +521,7 @@ M.forEach(m=>idx.push({k:'委員',t:`${m[1]}（${m[5]}）`,s:m[3],x:'委員 名�
 scope.forEach(c=>idx.push({k:'範圍',t:c[1],s:c[3],x:'受理 範圍 可以送 社會科學 行為科學 教育 介入 問卷 訪談',a:go('scope')}));
 idx.push({k:'範圍',t:'不受理：人體試驗、藥品及醫材臨床試驗',s:'請送具人體試驗審查資格之醫療機構審查會',x:'不受理 臨床試驗 藥品 醫材',a:go('scope')});
 idx.push({k:'聯絡',t:'研究參與者諮詢與申訴',s:'申訴專線申請中，目前請以電子郵件聯絡行政窗口',x:'申訴 撤回同意 抱怨 參與者 受試者 email 電子郵件',a:go('contact')});
+idx.push({k:'課程',t:'研究倫理與 GCP 課程',s:'國內外研究倫理、GCP 的實體、視訊與線上自學課程，每月更新',x:'課程 教育訓練 時數 GCP 研究倫理 講習班 線上課程 證書 訓練',a:go('training')});
 idx.push({k:'時程',t:'設立與查核時程：何時開始受理送審',s:'預計 116 年 5 月申請查核，8–10 月接受查核，最快 116 年 12 月公告結果後開始受理',x:'時程 查核 訪查 醫策會 開始受理 什麼時候 何時 送審 時間',a:go('timeline')});
 idx.push({k:'系統',t:'前往線上送審系統',s:'註冊、填寫、簽署、繳費、查進度',x:'登入 註冊 送審 進度 系統 申請',a:()=>window.open(SYSTEM_URL,'_blank','noopener')});
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -510,9 +540,35 @@ $('sq').addEventListener('keydown',e=>{const rs=[...$('sr').querySelectorAll('.r
 function openSearch(q){$('sq').value=q;run();openD(sd);setTimeout(()=>$('sq').focus(),30)}
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!sd.open&&!dd.open){e.preventDefault();openSearch('')}});
 
-const secs=['top','timeline','scope','flow','fees','docs','members','faq','contact'].map(id=>$(id));
+const secs=['top','timeline','scope','flow','fees','training','docs','members','faq','contact'].map(id=>$(id));
 const so=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){const id=en.target.id;document.querySelectorAll('.links a,.toc a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));document.querySelectorAll('.tabbar [data-t]').forEach(a=>a.classList.toggle('on',a.dataset.t===id))}},{rootMargin:'-45% 0px -50% 0px'});
 secs.forEach(s=>so.observe(s));
+}
+</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+const today=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
+const wd='日一二三四五六';
+const fmt=d=>{const [y,m,dd]=d.split('-').map(Number);const w=new Date(y,m-1,dd).getDay();return {top:`${m}/${dd}（${wd[w]}）`,sub:`${y-1911} 年`}};
+let data=null,k='all';
+const draw=()=>{if(!data)return;
+  const sch=(data.scheduled||[]).filter(c=>c.date>=today).sort((a,b)=>a.date.localeCompare(b.date));
+  const onl=data.online||[];
+  let rows=[];
+  if(k==='all'||k==='sch'||k==='GCP'||k==='研究倫理')rows=rows.concat(sch.filter(c=>k==='all'||k==='sch'||c.type===k).map(c=>{const f=fmt(c.date);const dl=c.deadline&&c.deadline>=today?`<span class="ctag s">報名至 ${esc(c.deadline.slice(5).replace('-','/'))}</span>`:'';return `<div class="crs"><div class="cdt">${f.top}<small>${f.sub}${c.time?'・'+esc(c.time):''}</small></div><div><h3><a href="${safe(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h3><p>${esc(c.org)}　${esc(c.place)}</p><span class="ctag g">${esc(c.type)}</span><span class="ctag">${esc(c.mode)}</span>${c.gender?'<span class="ctag">含性別議題</span>':''}${dl}</div><div class="chr">${esc(c.hours)}<small>${esc(c.fee||'費用見報名頁')}</small></div></div>`}));
+  if(k==='all'||k==='onl'||k==='GCP'||k==='研究倫理')rows=rows.concat(onl.filter(c=>k==='all'||k==='onl'||c.type===k).map(c=>`<div class="crs"><div class="cdt">隨時<small>線上自學</small></div><div><h3><a href="${safe(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h3><p>${esc(c.org)}｜${esc(c.desc)}</p><span class="ctag g">${esc(c.type)}</span><span class="ctag">線上自學</span></div><div class="chr">${esc(c.hours)}<small>${esc(c.fee)}</small></div></div>`));
+  $('clist').innerHTML=rows.length?rows.join(''):'<p style="padding:16px 0;color:var(--mute)">目前沒有符合的課程，下次更新時會補上新場次。</p>';
+  [...$('ctabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+};
+$('ctabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){k=b.dataset.k;draw()}});
+fetch('courses.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{data=d;
+  $('cnote').textContent=`最後更新：${d.updated}。${d.note||''}`;
+  $('csrc').innerHTML='<b style="display:block;margin-bottom:4px">更多課程請見：</b>'+(d.sources||[]).map(x=>`<a href="${safe(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join('');
+  draw();
+}).catch(()=>{$('clist').innerHTML='<p style="padding:16px 0;color:var(--mute)">課程資料暫時無法載入，請稍後再試。</p>'});
 }
 </script>
 </body>
