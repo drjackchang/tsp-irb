@@ -278,7 +278,12 @@ section.s:last-child{border:0;margin-bottom:0}
 .mtool button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;border-top:2px solid var(--ink)}
 .mem{display:flex;gap:14px;padding:15px 0;border:0;border-bottom:1px solid var(--line)}
-.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:17px;flex:none;background:var(--alt)!important;color:var(--ink)}
+.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;overflow:hidden}
+.av svg{width:46px;height:46px;display:block}
+.av.m{background:light-dark(#e3eef8,#183049);color:light-dark(#3d7fb8,#7fb6e6)}
+.av.f{background:light-dark(#f8e7ec,#3d2029);color:light-dark(#c0607d,#e597ad)}
+.gk{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:14px;color:var(--mute);margin:-6px 0 16px}
+.gk i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline-end:6px;vertical-align:-1px}
 .mem b{font-size:17px}
 .mem .r{font-size:12px;font-weight:700;color:#fff;background:var(--blue);padding:1px 8px;margin-inline-start:8px;vertical-align:2px}
 .mem p{font-size:14px;color:var(--mute);line-height:1.5;margin:2px 0 4px}
@@ -293,6 +298,7 @@ section.s:last-child{border:0;margin-bottom:0}
 <section class="s" id="members">
   <div class="sh"><h2>第一屆委員名單<span class="en">Committee members</span></h2><p>任期民國116年8月1日至118年7月31日。依《人體研究倫理審查委員會組織及運作管理辦法》第3條公開委員姓名、職業及與本會之關係。更新日期：115年12月1日。</p></div>
   <div class="mtool" id="mf" role="group" aria-label="篩選委員"></div>
+  <p class="gk"><span><i style="background:light-dark(#3d7fb8,#7fb6e6)"></i>男性委員 7 位</span><span><i style="background:light-dark(#c0607d,#e597ad)"></i>女性委員 7 位</span><span>任一性別皆達 1/3 以上（章程第 6 條）</span></p>
   <div class="mg" id="mList"></div>
   <div class="stat"><span><b>14</b>位委員</span><span><b>8</b>位機構外（≥ 2/5）</span><span><b>7:7</b>男女比例</span><span><b>3</b>位非生醫背景</span></div>
 </section>
@@ -459,8 +465,9 @@ drawDocs('');$('dq').addEventListener('input',e=>drawDocs(e.target.value.trim())
 
 const M=[['主任委員','連群','男','台灣臨床研究倫理審查學會 理事','o','研究倫理專家'],['委員','郭良基','男','高雄醫學大學附設中和紀念醫院 外傷及重症外科主治醫師','o','法律專家'],['委員','張愛倩','女','亞安管理顧問有限公司 負責人','o','社會公正人士'],['委員','林育秀','女','國立中正大學資訊管理學系 副教授','o','非生物醫學背景'],['委員','陳巧珊','女','國立臺北護理健康大學資訊管理系 助理教授','o','非生物醫學背景'],['委員','林利珍','女','三軍總醫院數位醫療中心 專案管理師','o','醫療專業'],['委員','柳育澤','男','國立中興大學動物科學系 助理教授','i','科學專業'],['委員','陳豐仁','男','新北市政府消防局 分隊長','i','緊急救護專業'],['委員','楊尚樵','男','桃園市政府消防局桃園分隊 小隊長','i','緊急救護專業'],['委員','李佩玲','女','高雄醫學大學附設中和紀念醫院 高級組員','i','醫療專業'],['委員','余珮蓉','女','馬偕醫學大學護理學系 助理教授','o','醫療專業'],['委員','黃資富','男','國立臺灣師範大學 博士後研究員','o','統計專業'],['委員','唐貞綾','女','高雄醫學大學附設中和紀念醫院 外傷及重症外科主治醫師','i','醫療專業'],['委員','蕭力愷','男','新北市政府消防局 大隊長；臺灣警察專科學校 副教授','i','緊急救護專業']];
 const cat={'研究倫理專家':'#7a5af0','法律專家':'#7a5af0','社會公正人士':'#d9467a','非生物醫學背景':'#d9467a','醫療專業':'#1f7fd1','科學專業':'#1f7fd1','統計專業':'#1f7fd1','緊急救護專業':'#e5533d'};
-const mf=[['全部',()=>1],['機構外',m=>m[4]==='o'],['機構內',m=>m[4]==='i'],['非生醫背景',m=>/非生物|法律|社會公正/.test(m[5])],['緊急救護',m=>m[5]==='緊急救護專業'],['醫療與科學',m=>/醫療|科學|統計/.test(m[5])]];
-let mk=0;const drawM=()=>{$('mList').innerHTML=M.filter(mf[mk][1]).map(m=>`<div class="mem gl"><span class="av" style="background:${cat[m[5]]}">${m[1][0]}</span><div><b>${m[1]}</b>${m[0]!=='委員'?`<span class="r">${m[0]}</span>`:''}<p>${m[3]}</p><span class="tg">${m[5]}</span><span class="tg">${m[4]==='o'?'機構外':'機構內'}・${m[2]}</span></div></div>`).join('');[...$('mf').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===mk))};
+const AVM='<svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="18" r="8" fill="currentColor"/><path d="M15 15.5c0-5.5 3.8-8.5 8-8.5s8 3 8 8.5c-1.6-2.2-4.4-3.2-8-3.2s-6.4 1-8 3.2z" fill="currentColor" opacity=".55"/><path d="M8 46c0-9 6.7-15 15-15s15 6 15 15z" fill="currentColor"/></svg>',AVF='<svg viewBox="0 0 46 46" aria-hidden="true"><path d="M13 30c-1-4 0-8 0-12 0-6.5 4.5-11 10-11s10 4.5 10 11c0 4 1 8 0 12z" fill="currentColor" opacity=".55"/><circle cx="23" cy="18.5" r="7.5" fill="currentColor"/><path d="M8 46c0-9 6.7-15 15-15s15 6 15 15z" fill="currentColor"/></svg>';
+const mf=[['全部',()=>1],['機構外',m=>m[4]==='o'],['機構內',m=>m[4]==='i'],['非生醫背景',m=>/非生物|法律|社會公正/.test(m[5])],['緊急救護',m=>m[5]==='緊急救護專業'],['醫療與科學',m=>/醫療|科學|統計/.test(m[5])],['男性',m=>m[2]==='男'],['女性',m=>m[2]==='女']];
+let mk=0;const drawM=()=>{$('mList').innerHTML=M.filter(mf[mk][1]).map(m=>`<div class="mem gl"><span class="av ${m[2]==='男'?'m':'f'}" role="img" aria-label="${m[2]}性委員">${m[2]==='男'?AVM:AVF}</span><div><b>${m[1]}</b>${m[0]!=='委員'?`<span class="r">${m[0]}</span>`:''}<p>${m[3]}</p><span class="tg">${m[5]}</span><span class="tg">${m[4]==='o'?'機構外':'機構內'}・${m[2]}</span></div></div>`).join('');[...$('mf').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===mk))};
 $('mf').innerHTML=mf.map(x=>`<button type="button">${x[0]}</button>`).join('');
 $('mf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){mk=[...$('mf').children].indexOf(b);drawM()}});drawM();
 
