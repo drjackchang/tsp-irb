@@ -91,7 +91,7 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
       <div class="sbox" role="button" tabindex="0" data-open-search aria-label="搜尋網站"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>搜尋費用、同意書、免審、結案…</span><b>搜尋</b></div>
       <div class="hot">常用：<span id="hot" style="display:contents"></span></div>
     </div>
-    <aside class="call"><h3>目前尚未受理送審</h3><span class="en">Not yet accepting applications</span><p>委員名單已獲衛生福利部同意備查（115年12月8日 衛部醫字第1150033467號）。依《人體研究法》第18條，須通過主管機關查核後始得審查，開始受理日期將公告於本站。</p><a class="lk" href="#" data-doc="7">閱讀衛福部備查函</a></aside>
+    <aside class="call"><h3>目前尚未受理送審</h3><span class="en">Not yet accepting applications</span><p>委員名單已獲衛生福利部同意備查（115年12月8日 衛部醫字第1150033467號）。依《人體研究法》第18條，須通過主管機關查核後始得審查。預計 116 年 5 月申請查核，最快於 116 年 12 月公告結果後開始受理。</p><a class="lk" href="#timeline">看完整時程</a>　<a class="lk" href="#" data-doc="7">閱讀衛福部備查函</a></aside>
   </div>
 </header>
 
@@ -107,6 +107,39 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
 @media(max-width:900px){.qls{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.qls{grid-template-columns:minmax(0,1fr);gap:10px}.ql{padding:16px}}
 </style>
+<style>
+.tl{margin-top:clamp(48px,6vw,72px)}
+.tl .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:22px}
+.tl .hd p{font-size:14px;color:var(--mute)}
+.tls{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.tls::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--line)}
+.tls li{position:relative;padding:34px 14px 0 0}
+.tls li::before{content:"";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:var(--bg);border:3px solid var(--line);box-sizing:border-box}
+.tls li.done::before{background:var(--blue);border-color:var(--blue)}
+.tls li.done::after{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--blue);z-index:-1}
+.tls li:last-child{padding-bottom:0}
+.tls li.goal::before{border-color:var(--blue);background:var(--tint)}
+.tls time{display:block;font:700 15px Inter,"Noto Sans TC",sans-serif;color:var(--blue)}
+.tls li:not(.done) time{color:var(--ink)}
+.tls b{display:block;font-size:16px;margin:4px 0 4px;line-height:1.4}
+.tls span{display:block;font-size:13px;color:var(--mute);line-height:1.55}
+.tls em{display:inline-block;font-style:normal;font-size:12px;font-weight:700;padding:1px 8px;margin-top:8px;background:var(--tint);color:var(--blue)}
+.tls li.done em{background:var(--blue);color:#fff}
+@media(max-width:1000px){.tls{grid-template-columns:minmax(0,1fr)}.tls::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto}.tls li{padding:0 0 22px 40px}.tls li.done::after{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto}}
+</style>
+<section class="w tl" id="timeline" aria-labelledby="tlh">
+  <div class="hd"><h2 id="tlh">設立與查核時程<span class="en">Establishment and accreditation timeline</span></h2><p>116 年度日期為依醫策會 115 年度作業推估，實際以醫策會公告為準。</p></div>
+  <ol class="tls">
+    <li class="done"><time>115.11.08</time><b>理事會通過設立</b><span>組織章程、委員遴聘要點、收費標準等規章通過</span><em>已完成</em></li>
+    <li class="done"><time>115.12.08</time><b>委員名單獲衛福部備查</b><span>衛部醫字第1150033467號</span><em>已完成</em></li>
+    <li><time>116 年 1–4 月</time><b>完成查核準備</b><span>訂定並公開標準作業程序（SOP）、委員教育訓練、設置專責人員與檔案室、線上審查系統依 SOP 調整</span><em>進行中</em></li>
+    <li><time>116 年 5 月下旬</time><b>向醫策會申請查核</b><span>提出查核申請書</span><em>預計</em></li>
+    <li><time>116 年 6–7 月</time><b>繳交申報資料</b><span>自評資料表、SOP、會議紀錄等</span><em>預計</em></li>
+    <li><time>116 年 8–10 月</time><b>接受定期查核</b><span>書面審查與視訊訪談，必要時實地訪查</span><em>預計</em></li>
+    <li class="goal"><time>116 年 12 月</time><b>公告結果、開始受理</b><span>衛福部公告查核通過後，本會才開始受理研究計畫送審；117 年另接受實地查核</span><em>預計</em></li>
+  </ol>
+</section>
+
 <nav class="w" aria-label="我想要">
   <h2 class="qhead">我想要…<span class="en">I want to…</span></h2>
   <div class="qls" id="tasks"></div>
@@ -146,7 +179,7 @@ section.s:last-child{border:0;margin-bottom:0}
 .sh p{color:var(--mute);max-width:48em;margin-top:14px}
 </style>
 <div class="w main">
-<aside class="toc" aria-label="本頁內容"><b>本頁內容</b><span class="en">On this page</span><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查類別與費用</a><a href="#docs">規章與文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a><a href="#contact">聯絡與申訴</a><a class="go sys" href="#">前往線上送審</a></aside>
+<aside class="toc" aria-label="本頁內容"><b>本頁內容</b><span class="en">On this page</span><a href="#timeline">設立與查核時程</a><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查類別與費用</a><a href="#docs">規章與文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a><a href="#contact">聯絡與申訴</a><a class="go sys" href="#">前往線上送審</a></aside>
 <main>
 
 <style>
@@ -429,7 +462,7 @@ let mk=0;const drawM=()=>{$('mList').innerHTML=M.filter(mf[mk][1]).map(m=>`<div 
 $('mf').innerHTML=mf.map(x=>`<button type="button">${x[0]}</button>`).join('');
 $('mf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){mk=[...$('mf').children].indexOf(b);drawM()}});drawM();
 
-const faq=[['現在可以送審了嗎？','還不行。委員名單已獲衛福部同意備查，但依《人體研究法》第 18 條及章程第 22 條，須通過主管機關委託之查核後才能審查。開始受理日期會公告在本站。'],['沒有隸屬任何研究機構，可以送審嗎？','可以。依《人體研究法》第 9、10 條，未隸屬研究機構的研究人員可送本會審查，例如第一線救護人員、獨立研究者。'],['一定要是學會會員嗎？','不需要。會員與非會員都可送審，送審時為有效會員者適用會員費率。'],['社會行為科學或教育研究可以送嗎？','可以。問卷、訪談、焦點團體、觀察等社會行為科學研究，以及課程、模擬、VR 或 AI 教學等教育與訓練介入研究，本會都受理；多數屬免除或簡易審查，實際類別依主管機關公告由審查會判定。'],['哪些研究不能送本會？','醫療法所定之人體試驗，以及藥品、醫療器材臨床試驗，本會不受理，請送具人體試驗審查資格之醫療機構審查會。'],['我的研究屬於免審、簡易還是一般審查？','線上系統會依研究分流資料對照主管機關公告提供建議，最後由審查會判定。救護紀錄表去識別分析、匿名問卷多屬免除或簡易審查；涉及緊急情境收案、易受傷害族群或可直接識別個資者，通常需一般審查。'],['需要紙本或親筆簽名嗎？','不需要。申請、簽署、繳費、補件與審查結果都在線上完成，以手寫簽名在系統內電子簽署。'],['研究團隊需要什麼教育訓練？','申請時需填列研究團隊近三年研究倫理教育訓練時數並檢附證明，可在線上系統個人資料頁上傳。'],['審查通過後還要做什麼？','計畫變更須先送修正案；依核准函頻率提出持續審查；嚴重不良事件、非預期問題或計畫偏差要通報；研究結束提出結案報告。持續審查、結案與通報不收費。'],['研究參與者要怎麼申訴？','請見「聯絡與申訴」。審查會負責研究對象諮詢及申訴，會保密並由主任委員督導處置。']];
+const faq=[['現在可以送審了嗎？','還不行。委員名單已獲衛福部同意備查，但依《人體研究法》第 18 條及章程第 22 條，須通過主管機關委託之查核後才能審查。本會預計 116 年 5 月向醫策會申請查核，8–10 月接受查核，最快 116 年 12 月公告結果後開始受理。實際日期以醫策會公告為準，開始受理時會公告在本站。'],['沒有隸屬任何研究機構，可以送審嗎？','可以。依《人體研究法》第 9、10 條，未隸屬研究機構的研究人員可送本會審查，例如第一線救護人員、獨立研究者。'],['一定要是學會會員嗎？','不需要。會員與非會員都可送審，送審時為有效會員者適用會員費率。'],['社會行為科學或教育研究可以送嗎？','可以。問卷、訪談、焦點團體、觀察等社會行為科學研究，以及課程、模擬、VR 或 AI 教學等教育與訓練介入研究，本會都受理；多數屬免除或簡易審查，實際類別依主管機關公告由審查會判定。'],['哪些研究不能送本會？','醫療法所定之人體試驗，以及藥品、醫療器材臨床試驗，本會不受理，請送具人體試驗審查資格之醫療機構審查會。'],['我的研究屬於免審、簡易還是一般審查？','線上系統會依研究分流資料對照主管機關公告提供建議，最後由審查會判定。救護紀錄表去識別分析、匿名問卷多屬免除或簡易審查；涉及緊急情境收案、易受傷害族群或可直接識別個資者，通常需一般審查。'],['需要紙本或親筆簽名嗎？','不需要。申請、簽署、繳費、補件與審查結果都在線上完成，以手寫簽名在系統內電子簽署。'],['研究團隊需要什麼教育訓練？','申請時需填列研究團隊近三年研究倫理教育訓練時數並檢附證明，可在線上系統個人資料頁上傳。'],['審查通過後還要做什麼？','計畫變更須先送修正案；依核准函頻率提出持續審查；嚴重不良事件、非預期問題或計畫偏差要通報；研究結束提出結案報告。持續審查、結案與通報不收費。'],['研究參與者要怎麼申訴？','請見「聯絡與申訴」。審查會負責研究對象諮詢及申訴，會保密並由主任委員督導處置。']];
 $('faqList').innerHTML=faq.map((q,i)=>`<details id="q${i}"><summary>${q[0]}</summary><div>${q[1]}</div></details>`).join('');
 
 const dd=$('dd'),sd=$('sd');
@@ -450,6 +483,7 @@ M.forEach(m=>idx.push({k:'委員',t:`${m[1]}（${m[5]}）`,s:m[3],x:'委員 名�
 scope.forEach(c=>idx.push({k:'範圍',t:c[1],s:c[3],x:'受理 範圍 可以送 社會科學 行為科學 教育 介入 問卷 訪談',a:go('scope')}));
 idx.push({k:'範圍',t:'不受理：人體試驗、藥品及醫材臨床試驗',s:'請送具人體試驗審查資格之醫療機構審查會',x:'不受理 臨床試驗 藥品 醫材',a:go('scope')});
 idx.push({k:'聯絡',t:'研究參與者諮詢與申訴',s:'申訴專線申請中，目前請以電話或 Email 聯絡行政窗口',x:'申訴 撤回同意 抱怨 參與者 受試者 電話 email',a:go('contact')});
+idx.push({k:'時程',t:'設立與查核時程：何時開始受理送審',s:'預計 116 年 5 月申請查核，8–10 月接受查核，最快 116 年 12 月公告結果後開始受理',x:'時程 查核 訪查 醫策會 開始受理 什麼時候 何時 送審 時間',a:go('timeline')});
 idx.push({k:'系統',t:'前往線上送審系統',s:'註冊、填寫、簽署、繳費、查進度',x:'登入 註冊 送審 進度 系統 申請',a:()=>window.open(SYSTEM_URL,'_blank','noopener')});
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const hl=(s,q)=>{s=esc(s);if(!q)return s;const e=esc(q);return s.split(e).join(`<mark>${e}</mark>`)};
@@ -467,7 +501,7 @@ $('sq').addEventListener('keydown',e=>{const rs=[...$('sr').querySelectorAll('.r
 function openSearch(q){$('sq').value=q;run();openD(sd);setTimeout(()=>$('sq').focus(),30)}
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!sd.open&&!dd.open){e.preventDefault();openSearch('')}});
 
-const secs=['top','scope','flow','fees','docs','members','faq','contact'].map(id=>$(id));
+const secs=['top','timeline','scope','flow','fees','docs','members','faq','contact'].map(id=>$(id));
 const so=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){const id=en.target.id;document.querySelectorAll('.links a,.toc a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));document.querySelectorAll('.tabbar [data-t]').forEach(a=>a.classList.toggle('on',a.dataset.t===id))}},{rootMargin:'-45% 0px -50% 0px'});
 secs.forEach(s=>so.observe(s));
 }
