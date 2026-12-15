@@ -70,7 +70,7 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
 .sbox{margin-top:26px;display:flex;align-items:center;gap:10px;border:2px solid var(--ink);padding:5px 5px 5px 16px;cursor:text;max-width:640px}
 .sbox span{flex:1;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sbox b{background:var(--ink);color:var(--bg);height:44px;display:grid;place-items:center;padding:0 20px;flex:none}
-.hot{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px;font-size:14px;color:var(--mute)}
+.hot{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:14px;color:var(--mute)}
 .hot button{border:0;background:none;color:var(--blue);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px 0;min-height:32px}
 .call{background:var(--tint);padding:24px 26px;border-top:4px solid var(--blue)}
 .call h3{font-size:18px;margin-bottom:4px}
@@ -108,7 +108,9 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
 @media(max-width:560px){.qls{grid-template-columns:minmax(0,1fr);gap:10px}.ql{padding:16px}}
 </style>
 <style>
-.tl{margin-top:clamp(48px,6vw,72px)}
+.tl{margin-top:28px}
+.tl .box{border:1px solid var(--line);border-top:4px solid var(--blue);background:var(--bg);padding:clamp(18px,3vw,28px) clamp(18px,3vw,32px) clamp(20px,3vw,30px)}
+.tl h2{font-size:clamp(22px,2.6vw,28px)}
 .tl .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:22px}
 .tl .hd p{font-size:14px;color:var(--mute)}
 .tls{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
@@ -127,7 +129,7 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
 .tls li.done em{background:var(--blue);color:#fff}
 @media(max-width:1000px){.tls{grid-template-columns:minmax(0,1fr)}.tls::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto}.tls li{padding:0 0 22px 40px}.tls li.done::after{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto}}
 </style>
-<section class="w tl" id="timeline" aria-labelledby="tlh">
+<section class="w tl" id="timeline" aria-labelledby="tlh"><div class="box">
   <div class="hd"><h2 id="tlh">設立與查核時程<span class="en">Establishment and accreditation timeline</span></h2><p>116 年度日期為依醫策會 115 年度作業推估，實際以醫策會公告為準。</p></div>
   <ol class="tls">
     <li class="done"><time>115.11.08</time><b>理事會通過設立</b><span>組織章程、委員遴聘要點、收費標準等規章通過</span><em>已完成</em></li>
@@ -138,7 +140,7 @@ p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inheri
     <li><time>116 年 8–10 月</time><b>接受定期查核</b><span>書面審查與視訊訪談，必要時實地訪查</span><em>預計</em></li>
     <li class="goal"><time>116 年 12 月</time><b>公告結果、開始受理</b><span>衛福部公告查核通過後，本會才開始受理研究計畫送審；117 年另接受實地查核</span><em>預計</em></li>
   </ol>
-</section>
+</div></section>
 
 <nav class="w" aria-label="我想要">
   <h2 class="qhead">我想要…<span class="en">I want to…</span></h2>
