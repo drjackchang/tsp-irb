@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TSP-IRB 人體研究倫理審查委員會</title>
+<meta name="claude:search" content="台灣醫療救護學會人體研究倫理審查委員會（TSP-IRB）網站，版面參考澳洲大學研究倫理頁：救護車照片橫幅、麵包屑、黑色大標題與中英雙語小標、藍色連結與方塊入口、黑色頁尾。可搜尋費用、流程、規章、委員與常見問題，並進入線上倫理審查系統。">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 參考 Monash：白底、黑字、單一藍色強調、淺灰圖形橫幅、黑色頁尾；中英雙語標題取自 TSP 官網 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--alt:light-dark(#f3f3f3,#1c1f23);--ink:light-dark(#1a1a1a,#ececec);--mute:light-dark(#5a5a5a,#a5a9ad);--line:light-dark(#dcdcdc,#30343a);--blue:light-dark(#006dae,#4fa8e6);--blue-d:light-dark(#00508a,#7cc0f0);--tint:light-dark(#eaf3fa,#16273a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Inter","Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;line-height:1.25}h2{font-size:clamp(26px,3vw,32px);font-weight:700}h3{font-size:18px;font-weight:700}
+.en{display:block;font:500 15px Inter,sans-serif;color:var(--mute);margin-top:4px}
+p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.scroll{overflow-x:auto}html{scroll-padding-top:90px;scroll-behavior:smooth}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.gl{background:var(--bg);border:1px solid var(--line)}
+.lk{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.util{background:var(--alt);font-size:13px;color:var(--mute)}
+.util .w{display:flex;justify-content:flex-end;gap:22px;min-height:34px;align-items:center}
+.util a:hover{color:var(--ink);text-decoration:underline}
+.util span{margin-inline-end:auto}
+.nav{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;gap:20px;min-height:74px}
+.brand{display:flex;align-items:center;gap:14px;flex:none}
+.mark{width:52px;height:52px;flex:none;object-fit:contain}
+.brand b{display:block;font-size:18px;font-weight:700;line-height:1.2}
+.brand small{display:block;font-size:12px;color:var(--mute);line-height:1.3}
+.brand i{width:1px;height:34px;background:var(--line);display:block}
+.links{display:flex;margin-inline-start:auto;height:74px}
+.links a{display:flex;align-items:center;padding:0 13px;font-size:15px;font-weight:700;border-bottom:4px solid transparent;margin-bottom:-1px}
+.links a:hover,.links a.on{border-bottom-color:var(--blue)}
+.sbtn{display:flex;align-items:center;gap:6px;height:44px;padding:0 10px;border:0;background:transparent;cursor:pointer;font-weight:700;font-size:15px}
+.sbtn:hover{color:var(--blue)}
+.go{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;background:var(--blue);color:#fff;font-weight:700;font-size:15px;flex:none;border:0}
+.go:hover{background:var(--blue-d)}
+@media(max-width:1080px){.links{display:none}.nav .sbtn{margin-inline-start:auto}}
+@media(max-width:600px){.util{display:none}.nav .go,.sbtn span{display:none}.brand i,.brand>span:last-child{display:none}.nav .w{min-height:62px}}
+</style>
+<div class="util"><div class="w"><span>社團法人台灣醫療救護學會 Taiwan Society of Paramedicine</span><a href="https://twparamedicine.org">學會官網</a><a href="#contact">聯絡我們</a><a class="sys" href="#">線上送審系統</a></div></div>
+<div class="nav"><div class="w">
+  <a class="brand" href="#top"><img class="mark" src="img/logo.png" alt="社團法人台灣醫療救護學會 會徽" width="52" height="52"><span><b>TSP-IRB</b><small>台灣醫療救護學會</small></span><i></i><span><b style="font-size:15px">人體研究倫理審查委員會</b><small>Research Ethics Committee</small></span></a>
+  <nav class="links" aria-label="主選單"><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查費用</a><a href="#docs">規章文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a></nav>
+  <button class="sbtn" type="button" data-open-search aria-label="搜尋"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>搜尋</span></button>
+  <a class="go sys" href="#">線上送審</a>
+</div></div>
+
+<style>
+.banner{background:#2a2118 url(img/hero.jpg) 60% 45%/cover;height:clamp(200px,30vw,420px)}
+.crumb{font-size:14px;color:var(--mute);padding:18px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.crumb a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.intro{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);padding:26px 0 0;align-items:start}
+.intro h1{font-size:clamp(32px,4.6vw,52px);font-weight:900;letter-spacing:-.01em}
+.intro .en{font-size:17px;margin:8px 0 22px}
+.lead{font-size:19px;font-weight:700;line-height:1.6;margin-bottom:14px}
+.intro p.b{color:var(--mute)}
+.sbox{margin-top:26px;display:flex;align-items:center;gap:10px;border:2px solid var(--ink);padding:5px 5px 5px 16px;cursor:text;max-width:640px}
+.sbox span{flex:1;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbox b{background:var(--ink);color:var(--bg);height:44px;display:grid;place-items:center;padding:0 20px;flex:none}
+.hot{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px;font-size:14px;color:var(--mute)}
+.hot button{border:0;background:none;color:var(--blue);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px 0;min-height:32px}
+.call{background:var(--tint);padding:24px 26px;border-top:4px solid var(--blue)}
+.call h3{font-size:18px;margin-bottom:4px}
+.call .en{margin:0 0 12px;font-size:13px}
+.call p{font-size:15px}
+.call a{display:inline-block;margin-top:12px;font-weight:700}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="banner" role="img" aria-label="救護人員與救護車在台灣街頭"></div>
+<header class="w" id="top">
+  <nav class="crumb" aria-label="導覽路徑"><a href="https://twparamedicine.org">台灣醫療救護學會</a><span>›</span><span>研究倫理</span><span>›</span><span>TSP-IRB</span></nav>
+  <div class="intro">
+    <div>
+      <h1>人體研究倫理審查委員會</h1>
+      <span class="en">Taiwan Society of Paramedicine Institutional Review Board（TSP-IRB）</span>
+      <p class="lead">保障研究參與者的權益與安全，審查到院前救護、緊急醫療、災難醫療、社會行為科學與教育介入等人體研究。</p>
+      <p class="b">本會依《人體研究法》第7條設置，獨立行使職權。全程線上送件、電子簽署；未隸屬研究機構的研究者，亦可依同法第9、10條送本會審查。</p>
+      <div class="sbox" role="button" tabindex="0" data-open-search aria-label="搜尋網站"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>搜尋費用、同意書、免審、結案…</span><b>搜尋</b></div>
+      <div class="hot">常用：<span id="hot" style="display:contents"></span></div>
+    </div>
+    <aside class="call"><h3>目前尚未受理送審</h3><span class="en">Not yet accepting applications</span><p>委員名單已獲衛生福利部同意備查（115年12月8日 衛部醫字第1150033467號）。依《人體研究法》第18條，須通過主管機關查核後始得審查，開始受理日期將公告於本站。</p><a class="lk" href="#" data-doc="7">閱讀衛福部備查函</a></aside>
+  </div>
+</header>
+
+<style>
+.qhead{margin:clamp(48px,6vw,72px) 0 18px}
+.qls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ql{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:14px;padding:22px 20px;border:1px solid var(--line);border-bottom:4px solid var(--line);transition:border-color .15s,background .15s}
+.ql:hover{border-bottom-color:var(--blue);background:var(--tint)}
+.qi{grid-column:1;grid-row:1/3;color:var(--blue);padding-top:2px}
+.ql b{grid-column:2;grid-row:1;font-size:18px}
+.ql span:not(.qi){font-size:14px;color:var(--mute);grid-column:2;grid-row:2}
+.ql i{grid-row:1/3;grid-column:3;font-style:normal;font-size:20px;color:var(--blue);align-self:center}
+@media(max-width:900px){.qls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.qls{grid-template-columns:minmax(0,1fr);gap:10px}.ql{padding:16px}}
+</style>
+<nav class="w" aria-label="我想要">
+  <h2 class="qhead">我想要…<span class="en">I want to…</span></h2>
+  <div class="qls" id="tasks"></div>
+</nav>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(48px,6vw,72px)}
+.fc{display:block;border:1px solid var(--line);border-bottom:4px solid var(--line);transition:border-color .15s}
+.fc:hover{border-bottom-color:var(--blue)}
+.fc .im{aspect-ratio:3/2;background:#ddd center/cover}
+.fc div.t{padding:18px 20px 20px}
+.fc small{font-size:13px;font-weight:700;color:var(--blue)}
+.fc h3{font-size:21px;margin:4px 0 8px}
+.fc p{font-size:15px;color:var(--mute)}
+.fc .mo{display:inline-block;margin-top:12px;font-weight:700;color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-size:15px}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.fc .im{aspect-ratio:16/8}}
+</style>
+<section class="w feat" aria-label="依身分分流">
+  <a class="fc" href="#flow"><div class="im" style="background-image:url(img/researcher.jpg)"></div><div class="t"><small>研究者 Researchers</small><h3>送審指引</h3><p>從註冊、研究分流、線上填寫到電子簽署，八個步驟完成送審；核准後的修正、持續審查與結案也在同一系統完成。</p><span class="mo">看送審流程</span></div></a>
+  <a class="fc" href="#scope"><div class="im" style="background-image:url(img/training.jpg)"></div><div class="t"><small>審查範圍 Scope</small><h3>救護、災難與教育研究</h3><p>受理到院前救護、災難醫療、社會行為科學、教育與訓練介入及公共衛生等人體研究。</p><span class="mo">看審查範圍</span></div></a>
+  <a class="fc" href="#members"><div class="im" style="background-image:url(img/committee.jpg)"></div><div class="t"><small>關於審查會 About</small><h3>委員與運作</h3><p>14 位委員中 8 位為機構外人士、男女各半，涵蓋法律、倫理、統計、醫療與緊急救護專業，獨立行使職權。</p><span class="mo">認識委員</span></div></a>
+</section>
+
+<style>
+.main{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px;padding-top:clamp(56px,7vw,88px)}
+.toc{position:sticky;top:96px;align-self:start;background:var(--alt);padding:18px 20px}
+.toc b{display:block;font-size:15px;margin-bottom:2px}
+.toc .en{font-size:12px;margin:0 0 10px}
+.toc a{display:block;padding:7px 0 7px 12px;border-inline-start:3px solid transparent;font-size:15px}
+.toc a:hover{color:var(--blue)}
+.toc a.on{border-inline-start-color:var(--blue);font-weight:700}
+.toc a.go{display:flex;align-items:center;margin-top:16px;border:0;justify-content:center;width:100%;padding:0 12px;color:#fff}
+@media(max-width:1000px){.main{grid-template-columns:minmax(0,1fr);gap:0}.toc{display:none}}
+section.s{padding-bottom:clamp(48px,6vw,72px);margin-bottom:clamp(48px,6vw,72px);border-bottom:1px solid var(--line)}
+section.s:last-child{border:0;margin-bottom:0}
+.sh{margin-bottom:24px}
+.sh p{color:var(--mute);max-width:48em;margin-top:14px}
+</style>
+<div class="w main">
+<aside class="toc" aria-label="本頁內容"><b>本頁內容</b><span class="en">On this page</span><a href="#scope">審查範圍</a><a href="#flow">送審流程</a><a href="#fees">審查類別與費用</a><a href="#docs">規章與文件</a><a href="#members">委員名單</a><a href="#faq">常見問題</a><a href="#contact">聯絡與申訴</a><a class="go sys" href="#">前往線上送審</a></aside>
+<main>
+
+<style>
+.sg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.sc{display:block;padding:16px 0 16px 18px;border:0;border-inline-start:3px solid var(--blue);margin-bottom:14px;background:none}
+.sc .ti{display:none}
+.sc h3{font-size:17px;margin-bottom:2px}
+.sc p{font-size:15px;color:var(--mute)}
+.no{margin-top:12px;padding:18px 22px;background:var(--alt);border:0}
+.no h3{font-size:17px}
+.no .en{font-size:13px;margin:0 0 8px}
+.no ul{margin:0 0 8px;padding-inline-start:1.2em}
+.no p{font-size:14px;color:var(--mute)}
+@media(max-width:640px){.sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="s" id="scope">
+  <div class="sh"><h2>審查範圍<span class="en">Scope of review</span></h2><p>本會會員及其他研究人員皆可送審；研究機構也可與本會約定委託審查。</p></div>
+  <div class="sg" id="scopeList"></div>
+  <div class="no gl"><h3>不受理</h3><span class="en">Not within scope</span><ul><li>醫療法所定之人體試驗</li><li>藥品臨床試驗</li><li>醫療器材臨床試驗</li></ul><p>上述案件請送具人體試驗審查資格之醫療機構審查會。</p></div>
+</section>
+
+<style>
+.flow{list-style:none;margin:0;padding:0;counter-reset:n;border-top:1px solid var(--line)}
+.flow .st{display:grid;grid-template-columns:56px minmax(0,1fr);grid-template-rows:auto 1fr;align-content:start;padding:16px 0;border-bottom:1px solid var(--line);counter-increment:n}
+.flow .st::before{content:counter(n);grid-row:1/3;width:36px;height:36px;border-radius:50%;border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font:700 15px Inter}
+.flow .st h3{font-size:17px;padding-top:5px}
+.flow .st p{font-size:15px;color:var(--mute)}
+.post{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:10px;background:var(--alt);border:0}
+.post div{padding:16px 18px;border-inline-start:1px solid var(--line)}
+.post div:first-child{border:0}
+.post b{display:block;font-size:15px}
+.post span{font-size:13px;color:var(--mute)}
+.ptitle{font-size:18px;font-weight:700;margin-top:32px}
+@media(max-width:760px){.post{grid-template-columns:repeat(2,minmax(0,1fr))}.post div:nth-child(3){border:0}.post div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="s" id="flow">
+  <div class="sh"><h2>送審流程<span class="en">How to apply</span></h2><p>無須下載 Word、列印、簽名再掃描。每個欄位只填一次，系統自動產生送審文件，並於送出前檢查內容是否前後一致。</p></div>
+  <ol class="flow" id="flowList"></ol>
+  <h3 class="ptitle">核准後<span class="en" style="display:inline;margin-inline-start:8px;font-size:14px">After approval</span></h3>
+  <div class="post gl" id="postList"></div>
+</section>
+
+<style>
+.fee{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+.seg{display:inline-flex;border:2px solid var(--ink);margin-bottom:16px}
+.seg button{border:0;background:transparent;padding:0 20px;cursor:pointer;font-weight:700;min-height:42px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#feeList{border-top:2px solid var(--ink)}
+.frow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.frow b{font:700 22px Inter;font-variant-numeric:tabular-nums;white-space:nowrap}
+.frow b small{font-size:13px;color:var(--mute);font-weight:500;margin-inline-start:3px}
+.frow.free b{color:var(--blue);font-size:17px}
+.fnote{font-size:13px;color:var(--mute);margin-top:14px}
+.kind{padding:18px 20px;margin-bottom:12px;background:var(--alt);border:0}
+.kind h3{font-size:17px;margin-bottom:4px;display:flex;gap:10px;align-items:center}
+.kind h3 i{display:none}
+.kind p{font-size:15px;color:var(--mute)}
+@media(max-width:860px){.fee{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="s" id="fees">
+  <div class="sh"><h2>審查類別與費用<span class="en">Review categories and fees</span></h2><p>審查類別由審查會依主管機關公告及計畫內容判定，系統建議之類別僅供參考。收費標準自本會通過查核、開始受理之日起施行。</p></div>
+  <div class="fee">
+    <div>
+      <div class="seg" role="group" aria-label="身分"><button type="button" data-m="1" aria-pressed="true">學會會員</button><button type="button" data-m="2" aria-pressed="false">非會員</button></div>
+      <div id="feeList"></div>
+      <p class="fnote">新臺幣／案。送審時為本會有效會員者適用會員費率。行政審查完成前撤回，或經判定不予受理者，全額退費；已進入審查程序者不予退費。研究機構委託審查依契約約定。</p>
+    </div>
+    <div id="kinds"></div>
+  </div>
+</section>
+
+<style>
+.dtool input{width:100%;height:50px;border:2px solid var(--ink);background:var(--bg);padding:0 16px;font-size:16px;color:var(--ink);margin-bottom:6px}
+.dl{display:grid;grid-template-columns:minmax(0,1fr)}
+.doc{font:inherit;color:inherit;text-align:start;width:100%;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 6px;border:0;border-bottom:1px solid var(--line);background:none}
+.doc:hover{background:var(--tint)}
+.doc .ti{color:var(--blue);display:block}
+.doc b{display:block;font-size:17px;color:var(--blue)}
+.doc span span{display:block;font-size:14px;color:var(--mute)}
+.doc em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}
+.doc em.soon{color:#b4441e;font-weight:700}
+.empty{padding:24px 0;color:var(--mute);border:0}
+@media(max-width:560px){.doc{grid-template-columns:auto minmax(0,1fr)}.doc em{grid-column:2}}
+</style>
+<section class="s" id="docs">
+  <div class="sh"><h2>規章與文件<span class="en">Policies and documents</span></h2><p>依法應公開之組織章程、收費標準與作業程序，點選即可閱讀全文。送審表單已整合於線上系統，無須另行下載。</p></div>
+  <div class="dtool"><input id="dq" type="search" placeholder="篩選文件，例如：迴避、退費" aria-label="篩選文件"></div>
+  <div class="dl" id="docList"></div>
+</section>
+
+<style>
+.mtool{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.mtool button{border:1px solid var(--ink);background:var(--bg);padding:0 16px;min-height:40px;cursor:pointer;font-size:14px;font-weight:500}
+.mtool button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;border-top:2px solid var(--ink)}
+.mem{display:flex;gap:14px;padding:15px 0;border:0;border-bottom:1px solid var(--line)}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:17px;flex:none;background:var(--alt)!important;color:var(--ink)}
+.mem b{font-size:17px}
+.mem .r{font-size:12px;font-weight:700;color:#fff;background:var(--blue);padding:1px 8px;margin-inline-start:8px;vertical-align:2px}
+.mem p{font-size:14px;color:var(--mute);line-height:1.5;margin:2px 0 4px}
+.tg{font-size:12px;color:var(--mute);margin-inline-end:10px}
+.tg+.tg::before{content:"·";margin-inline-end:10px}
+.stat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:26px;background:var(--alt)}
+.stat span{padding:18px 20px;font-size:13px;color:var(--mute);border-inline-start:1px solid var(--line)}
+.stat span:first-child{border:0}
+.stat b{display:block;color:var(--ink);font:700 30px Inter;line-height:1.2}
+@media(max-width:760px){.mg{grid-template-columns:minmax(0,1fr)}.stat{grid-template-columns:repeat(2,minmax(0,1fr))}.stat span:nth-child(3){border:0}.stat span:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="s" id="members">
+  <div class="sh"><h2>第一屆委員名單<span class="en">Committee members</span></h2><p>任期民國116年8月1日至118年7月31日。依《人體研究倫理審查委員會組織及運作管理辦法》第3條公開委員姓名、職業及與本會之關係。更新日期：115年12月1日。</p></div>
+  <div class="mtool" id="mf" role="group" aria-label="篩選委員"></div>
+  <div class="mg" id="mList"></div>
+  <div class="stat"><span><b>14</b>位委員</span><span><b>8</b>位機構外（≥ 2/5）</span><span><b>7:7</b>男女比例</span><span><b>3</b>位非生醫背景</span></div>
+</section>
+
+<style>
+.fq{border-top:2px solid var(--ink)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:10px;height:10px;border:solid var(--blue);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:6px 6px 0 0;flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:12px}
+details div{padding:0 40px 18px 0;color:var(--mute)}
+details.hl{background:var(--tint)}
+</style>
+<section class="s" id="faq">
+  <div class="sh"><h2>常見問題<span class="en">Frequently asked questions</span></h2></div>
+  <div class="fq" id="faqList"></div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cc{padding:22px;border:1px solid var(--line)}
+.cc h3{font-size:18px}
+.cc .en{font-size:13px;margin:0 0 14px}
+.cc dl{margin:0;display:grid;gap:10px}
+.cc dt{font-size:13px;color:var(--mute)}
+.cc dd{margin:0;font-size:16px;font-weight:500;overflow-wrap:anywhere}
+.cc dd a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.cc.hot{background:var(--tint);border:0;border-top:4px solid var(--blue)}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+.more{margin-top:40px}
+.more h3{font-size:20px;margin-bottom:10px}
+.more a{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);color:var(--blue);font-weight:500}
+.more a::after{content:"→"}
+.more a:hover{text-decoration:underline}
+</style>
+<section class="s" id="contact">
+  <div class="sh"><h2>聯絡與申訴<span class="en">Contact and complaints</span></h2><p>研究參與者對研究有疑問、認為權益受損或欲撤回同意，均可直接聯絡審查會。審查會將保密處理，並由主任委員督導後續處置。</p></div>
+  <div class="ct">
+    <div class="cc hot"><h3>研究參與者諮詢與申訴</h3><span class="en">For research participants</span><dl><dt>申訴專線</dt><dd>申請中，開通後公告</dd><dt>目前請以</dt><dd>電話或電子郵件聯絡行政窗口，主旨註明「研究對象申訴」</dd></dl></div>
+    <div class="cc"><h3>行政窗口</h3><span class="en">Secretariat</span><dl><dt>執行秘書</dt><dd>張育通</dd><dt>電子郵件</dt><dd><a href="mailto:admin@twparamedicine.org">admin@twparamedicine.org</a></dd></dl></div>
+    <div class="cc"><h3>通訊地址</h3><span class="en">Postal address</span><dl><dt>社團法人台灣醫療救護學會</dt><dd>251 新北市淡水區新市二路二段46號13樓</dd><dt>主任委員</dt><dd>連群</dd></dl></div>
+  </div>
+  <div class="more"><h3>延伸資源<span class="en" style="display:inline;margin-inline-start:8px;font-size:14px">Explore more</span></h3>
+    <a class="sys" href="#">TSP-IRB 線上倫理審查系統</a>
+    <a href="https://twparamedicine.org">台灣醫療救護學會官網</a>
+    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176">人體研究法（全國法規資料庫）</a>
+    <a href="#" data-doc="8">相關法規一覽</a>
+  </div>
+</section>
+
+</main></div>
+
+<style>
+footer{background:#000;color:#cfcfcf;margin-top:clamp(48px,6vw,80px);padding:48px 0 calc(100px + env(safe-area-inset-bottom));font-size:14px}
+footer .w{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:28px}
+footer b{display:block;color:#fff;font-size:18px;margin-bottom:8px}
+footer h4{color:#fff;font-size:15px;margin:0 0 10px}
+footer a{display:block;padding:3px 0}footer a:hover{color:#fff;text-decoration:underline}
+footer .cp{grid-column:1/-1;border-top:1px solid #333;padding-top:18px;font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(min-width:861px){footer{padding-bottom:40px}}
+@media(max-width:760px){footer .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .w>div:first-child{grid-column:1/-1}}
+</style>
+<footer><div class="w">
+  <div><img src="img/logo.png" alt="" width="64" height="64" style="display:block;margin-bottom:12px;background:#fff;border-radius:50%;padding:3px"><b>TSP-IRB</b><p>社團法人台灣醫療救護學會<br>人體研究倫理審查委員會<br>Taiwan Society of Paramedicine Institutional Review Board</p></div>
+  <div><h4>研究者 Researchers</h4><a href="#flow">送審流程</a><a href="#fees">審查費用</a><a href="#docs">規章文件</a><a class="sys" href="#">線上送審系統</a></div>
+  <div><h4>參與者 Participants</h4><a href="#contact">諮詢與申訴</a><a href="#faq">常見問題</a></div>
+  <div><h4>關於 About</h4><a href="#members">委員名單</a><a href="#scope">審查範圍</a><a href="https://twparamedicine.org">學會官網</a></div>
+  <p class="cp"><span>© 社團法人台灣醫療救護學會</span><span>依《人體研究法》及《人體研究倫理審查委員會組織及運作管理辦法》公開</span></p>
+</div></footer>
+
+<style>
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;justify-content:space-around;padding:4px 4px calc(4px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+.tabbar a,.tabbar button{display:grid;justify-items:center;gap:2px;font-size:11px;font-weight:500;color:var(--mute);padding:6px 4px;flex:1;border:0;background:transparent;cursor:pointer;min-height:52px}
+.tabbar .on{color:var(--blue)}
+.tabbar .cta{color:var(--blue);font-weight:700}
+@media(max-width:860px){.tabbar{display:flex}}
+</style>
+<nav class="tabbar" aria-label="快速導覽">
+  <a href="#top" data-t="top"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>首頁</a>
+  <a href="#flow" data-t="flow"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h6a4 4 0 010 8h-4a4 4 0 000 8h6"/></svg>流程</a>
+  <button type="button" data-open-search><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>搜尋</button>
+  <a href="#docs" data-t="docs"><svg class="ic" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>文件</a>
+  <a class="sys cta" href="#"><svg class="ic" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-3-7z"/></svg>送審</a>
+</nav>
+
+<style>
+dialog{border:0;padding:0;background:transparent;color:var(--ink);max-width:none;max-height:none;width:100%;height:100%;margin:0}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.sheet{width:min(760px,calc(100% - 24px));margin:min(9vh,72px) auto 0;max-height:calc(100% - min(9vh,72px) - 24px);display:flex;flex-direction:column;background:var(--bg);overflow:hidden;border-top:4px solid var(--blue)}
+.shd{display:flex;align-items:center;gap:10px;padding:14px 14px 14px 22px;border-bottom:1px solid var(--line)}
+.shd input{flex:1;border:0;background:transparent;font-size:19px;height:46px;color:var(--ink);outline:none}
+.shd h3{flex:1;font-size:21px}
+.shd small{display:block;font-size:13px;color:var(--mute);font-weight:500;margin-top:3px}
+.x{width:44px;height:44px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:20px;flex:none}
+.sbd{overflow:auto;padding:8px 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1px solid var(--line);background:var(--bg);padding:0 14px;min-height:38px;cursor:pointer;font-size:14px;color:var(--blue)}
+.res{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:start;border:0;border-bottom:1px solid var(--line);background:transparent;padding:14px 12px;cursor:pointer}
+.res:hover,.res.sel{background:var(--tint)}
+.res .k{font-size:12px;font-weight:700;color:var(--blue);flex:none;width:2.6em;margin-top:2px}
+.res b{display:block;font-size:16px}
+.res span{display:block;font-size:14px;color:var(--mute);line-height:1.5}
+.res mark{background:light-dark(#fde89a,#5a4a14);color:inherit}
+.dbody{padding:10px 14px 24px;line-height:1.8}
+.art{display:grid;grid-template-columns:6em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.art b{color:var(--blue)}
+.dbody h4{margin:20px 0 6px;font-size:17px}
+.dbody p{margin:0 0 10px}.dbody ul{margin:0 0 12px;padding-inline-start:1.2em}
+.dbody table{width:100%;border-collapse:collapse;font-size:15px}
+.dbody td,.dbody th{text-align:start;padding:9px 6px;border-bottom:1px solid var(--line)}.dbody th{color:var(--mute);font-weight:500;font-size:13px}
+.dbody a{color:var(--blue);text-decoration:underline}
+.btnp{display:inline-flex;align-items:center;height:46px;padding:0 22px;background:var(--blue);color:#fff!important;text-decoration:none!important;font-weight:700;margin-top:6px}
+@media(max-width:560px){.sheet{width:100%;margin:0;max-height:92%}.art{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<dialog id="sd" aria-label="搜尋"><div class="sheet"><div class="shd"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="sq" type="search" placeholder="搜尋費用、同意書、免審、結案…" autocomplete="off" aria-label="搜尋關鍵字"><button class="x" type="button" data-close aria-label="關閉">×</button></div><div class="sbd" id="sr"></div></div></dialog>
+<dialog id="dd" aria-labelledby="ddT"><div class="sheet"><div class="shd"><h3 id="ddT"></h3><button class="x" type="button" data-close aria-label="關閉">×</button></div><div class="sbd"><div class="dbody" id="ddB"></div></div></div></dialog>
+
+<script>
+{
+const SYSTEM_URL='https://claude.ai/artifact/MZfTA3q91EGrZayLu3WVqx'; /* 線上審查系統網址：正式上線後改這裡 */
+for(const a of document.querySelectorAll('a.sys')){a.href=SYSTEM_URL;a.target='_blank';a.rel='noopener'}
+const $=id=>document.getElementById(id);
+const I={send:'<path d="M4 12l16-8-6 16-3-7z"/>',scale:'<path d="M12 4v16M5 8h14M7 8l-3 7a3 3 0 006 0zM17 8l-3 7a3 3 0 006 0zM8 20h8"/>',coin:'<circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/>',refresh:'<path d="M20 11a8 8 0 00-14.6-4.5L4 8M4 4v4h4M4 13a8 8 0 0014.6 4.5L20 16M20 20v-4h-4"/>',file:'<path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>',heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 5a3 3 0 010 6M21 20a6 6 0 00-4-5.6"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .5c0 1.5-2.5 2-2.5 3.5M12 17h.01"/>',book:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19V5M8 7h7"/>',law:'<path d="M12 3v18M6 21h12M3 7h18M6 7l-3 6h6zM18 7l-3 6h6z"/>'};
+const ic=k=>`<svg class="ic" viewBox="0 0 24 24">${I[k]}</svg>`;
+
+const tasks=[['send','送新的研究案','#e5533d','線上填寫、電子簽署、線上繳費',()=>window.open(SYSTEM_URL,'_blank','noopener')],['scale','判斷審查類別','#0b8f87','免審、簡易或一般審查？','#fees'],['coin','查審查費','#1f7fd1','會員與非會員費率、退費規定','#fees'],['refresh','修正、持續審查、結案','#7a5af0','核准後的後續程序','#flow'],['file','看規章與文件','#0a4a52','章程、收費標準、作業程序','#docs'],['heart','我是研究參與者','#d9467a','諮詢、申訴、撤回同意','#contact']];
+$('tasks').innerHTML=tasks.map(t=>`<a class="ql" href="${typeof t[4]==='string'?t[4]:SYSTEM_URL}" ${typeof t[4]==='string'?'':'target="_blank" rel="noopener"'}><span class="qi">${ic(t[0])}</span><b>${t[1]}</b><span>${t[3]}</span><i aria-hidden="true">→</i></a>`).join('');
+
+const scope=[['send','到院前緊急救護與 EMS','#e5533d','救護處置、派遣、救護紀錄與登錄資料分析',0],['law','災難醫療與大量傷病患','#0a4a52','MCI 檢傷、應變演練、災難韌性',0],['users','社會行為科學研究','#7a5af0','問卷、訪談、焦點團體、觀察與行為研究，例如職業安全、心理壓力、組織與工作環境',1],['book','教育與訓練介入','#1f7fd1','課程、模擬、VR 或 AI 教學等介入成效，及學習評量研究',1],['heart','公共衛生與健康促進','#0b8f87','健康行為、健康識能、社區介入與政策評估',1],['file','其他相關健康科學研究','#d9467a','與救護、緊急醫療或健康照護相關之人體研究',0]];
+$('scopeList').innerHTML=scope.map(c=>`<div class="sc gl"><span class="ti" style="background:${c[2]}">${ic(c[0])}</span><span><h3>${c[1]}</h3><p>${c[3]}</p></span></div>`).join('');
+const flow=[['註冊帳號','Email 建立帳號，一次性驗證碼登入，上傳倫理訓練證明。'],['研究分流','回答研究類型、對象、資料可識別性，只顯示需要填的欄位。'],['填寫與自動檢查','系統建議審查類別，並比對各文件內容一致、要件齊備。',1],['電子簽署送件','主持人與協同主持人線上手寫簽名，不需紙本。'],['線上繳費','依類別與會員身分計費，確認繳費後進行行政審查。'],['行政審查','確認文件齊備；需補件時線上通知、直接重送。'],['委員審查','免審、簡易審查書面審查；一般審查提審查會議討論。',1],['審查結果','核准、修正後核准、修正後複審或不核准。核准前不得收案。']];
+$('flowList').innerHTML=flow.map(f=>`<li class="st"><h3>${f[0]}</h3><p>${f[1]}</p></li>`).join('');
+const post=[['修正案','變更須先核准，系統自動比對前後'],['持續審查','依核准函頻率提出'],['不良事件與偏差通報','嚴重不良事件、非預期問題'],['結案報告','資料保存至結束後 3 年']];
+$('postList').innerHTML=post.map(p=>`<div><b>${p[0]}</b><span>${p[1]}</span></div>`).join('');
+
+const fees=[['新案－免除審查',2000,3000],['新案－簡易審查',5000,8000],['新案－一般審查',10000,15000],['修正案－簡易審查',1000,1500],['修正案－一般審查',3000,5000],['持續審查、結案、不良事件及偏差通報',0,0]];
+const f=v=>v.toLocaleString('zh-TW');
+let mode=1;const drawFee=()=>{$('feeList').innerHTML=fees.map(r=>r[1]?`<div class="frow"><span>${r[0]}</span><b>${f(r[mode])}<small>元</small></b></div>`:`<div class="frow free"><span>${r[0]}</span><b>免收</b></div>`).join('');for(const b of document.querySelectorAll('.seg button'))b.setAttribute('aria-pressed',+b.dataset.m===mode)};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){mode=+b.dataset.m;drawFee()}});drawFee();
+const kinds=[['免除審查','#0b8f87','符合主管機關公告免審範圍、風險極低，例如不可識別個人的公開資料分析。'],['簡易審查','#1f7fd1','符合公告簡易審查範圍、不超過最低風險，委員書面審查，提審查會追認。'],['一般審查','#e5533d','涉及易受傷害族群、緊急情境收案或可直接識別個資等，提審查會議討論決議。']];
+$('kinds').innerHTML=kinds.map(k=>`<div class="kind gl"><h3><i style="background:${k[1]}"></i>${k[0]}</h3><p>${k[2]}</p></div>`).join('');
+
+const charter=[['第一條','本會為保障人體研究對象之權益與安全，依《人體研究法》第七條及《人體研究倫理審查委員會組織及運作管理辦法》第三條規定，設置人體研究倫理審查委員會（以下簡稱審查會），並訂定本章程。'],['第二條','審查會英文名稱為 Taiwan Society of Paramedicine Institutional Review Board，簡稱 TSP-IRB。'],['第三條','審查會任務：一、人體研究計畫之倫理審查。二、已核准研究計畫之持續審查、修正審查、結案審查及實地訪查。三、嚴重不良事件、非預期問題及計畫偏差之審查與處置。四、研究對象諮詢及申訴之處理。五、研究倫理教育訓練之推廣。六、其他與研究對象權益保護有關之事項。'],['第四條','審查會受理本會會員及其他研究人員所提之人體研究計畫，以到院前緊急救護、緊急醫療服務、災難醫療、救護教育及相關健康科學研究為主。研究人員未隸屬研究機構，或研究機構與本會約定由審查會審查者，得依《人體研究法》第九條、第十條規定送審查會審查。醫療法所定之人體試驗及藥品、醫療器材臨床試驗，審查會不予受理。'],['第五條','審查會獨立行使職權。本會應提供審查會運作所需之人力、場所及經費，不得就個別案件干預審查，或以經費、職務或其他方式影響委員之判斷。'],['第六條','審查會置委員七人至十五人，由本會理事長就具備醫學、護理、緊急醫療救護、公共衛生、研究方法、法律、倫理或其他相關專業或社會經驗之人士遴聘之。組成應符合：一、包含法律專家及其他社會公正人士。二、本會以外人士應占委員總數五分之二以上。三、任一性別委員不得低於委員總數三分之一。四、至少一人為本會以外且不具生物醫學科學背景之人士。所稱本會以外人士，指非本會會員，且未擔任本會理事、監事、職員，亦未與本會有聘僱、委任、顧問或其他經濟關係之人士。'],['第七條','審查會置主任委員一人，由理事長自委員中聘兼之，綜理會務並擔任會議主席。得置副主任委員一人，由主任委員自委員中推薦，經理事長聘兼之，襄助會務。主任委員不能執行職務時，由副主任委員代理；未置副主任委員或副主任委員亦不能執行職務時，由主任委員指定委員一人代理。'],['第八條','審查會置執行秘書一人，由理事長指派，承主任委員之命處理行政事務；並置行政人員若干人，辦理收件、會議、通知、檔案管理等事務。執行秘書及行政人員不參與審查決議。'],['第九條','委員任期二年，期滿得續聘。委員出缺時，應依組成規定補聘，補聘委員之任期至原任期屆滿為止。'],['第十條','委員有下列情事之一者，由主任委員提請理事長解聘：一、違反保密或利益迴避規定，情節重大。二、連續三次無故未出席審查會議，或年度出席率未達二分之一。三、未依規定完成教育訓練，經通知限期補正而屆期未補正。四、其他有損審查會公正性或不適任之情事。'],['第十一條','審查會議原則每月召開一次，由主任委員召集；必要時得召開臨時會議。審查會議應有委員總數二分之一以上出席，始得開會；出席委員應有本會以外且不具生物醫學科學背景之委員至少一人，且出席委員不得均為單一性別。'],['第十二條','審查會之決議，以出席委員過半數之同意行之；未出席者不得參與表決。投票結果應載明於會議紀錄。'],['第十三條','審查會得邀請相關領域專家或研究對象所屬特定群體之代表列席陳述意見，列席者不參與表決。'],['第十四條','委員有下列情形之一者，應就該審查案件迴避，不得參與討論及表決：一、為審查案件之計畫主持人、協同主持人或委託人。二、與計畫主持人有配偶、四親等內之血親或三親等內之姻親或曾有此關係。三、與審查案件委託人有聘僱關係。四、有具體事實足認有偏頗之虞。五、其他經審查會決議應予迴避。'],['第十五條','委員、行政人員及諮詢專家應簽署保密及利益衝突承諾書，對於因執行職務所知悉之研究資料及個人資料負保密義務；其義務於職務終止後仍繼續存在。'],['第十六條','委員應於就任前一年內或就任後三個月內完成研究倫理相關教育訓練六小時以上，就任後每年應完成四小時以上；行政人員應於就任前一年內或就任後三個月內完成六小時以上，就任後每年應完成八小時以上。教育訓練證明由審查會審查並保存。'],['第十七條','審查會依研究計畫之性質及風險，以免除審查、簡易審查或一般審查程序辦理；免除審查及簡易審查之範圍，依主管機關公告辦理。'],['第十八條','審查會應將委員之姓名、職業及與本會之關係，以及審查會議紀錄，公開於本會網站；委員名單並應報主管機關備查，異動時亦同。'],['第十九條','審查會應訂定研究計畫審查、會議運作、持續審查、文件管理等標準作業程序並公開之，每年至少檢討一次。'],['第二十條','審查會之審查、查核及研究計畫期中、期末等相關資料，應至少保存至研究計畫結束後三年。'],['第二十一條','審查會所需經費由本會編列預算支應；審查費依本會訂定之收費標準收取。'],['第二十二條','審查會應依《人體研究法》第十八條接受中央目的事業主管機關查核；查核通過前，不得審查人體研究案件。'],['第二十三條','本章程經理事會通過後施行，修正時亦同。']];
+const appoint=['本要點依本會人體研究倫理審查委員會（以下簡稱審查會）組織章程第六條規定訂定之。','委員應具備下列資格之一，並能遵守保密及利益迴避規定、按時出席會議：（一）醫學、護理、緊急醫療救護、公共衛生、統計或研究方法等專業，具相關實務或研究經驗。（二）法律專業，具法律學位或從事法律相關實務。（三）社會學、倫理學、教育、資訊、管理或其他領域，能代表一般社會觀點之社會公正人士。','委員之遴選，由秘書處依審查會業務需要及組成規定擬具候選名單，經主任委員同意後，陳請理事長遴聘；第一屆委員經理事會同意後聘任。','候選人應提供：（一）委員資料表，載明現職、學經歷及專長。（二）與本會關係聲明暨聘任同意書。（三）保密及利益衝突承諾書。（四）研究倫理教育訓練證明。（五）擔任法律專家者，應附法律學位或法律專業資格證明。','秘書處應逐一確認候選人之委員類別，包括法律專家、社會公正人士、本會以外人士及不具生物醫學科學背景人士，計算性別及本會以外人士比例，填載委員名冊，經主任委員核定。','委員由理事長核發聘書，載明職務及任期起訖日期。聘任後，委員之姓名、職業及與本會之關係公開於本會網站，並報主管機關備查。','委員任期屆滿前二個月，秘書處應彙整委員之出席、教育訓練及審查紀錄，提主任委員評估續聘；續聘時應重新檢核委員組成。','委員出缺致組成不符組織章程第六條規定時，應於二個月內補聘；補聘委員之任期至原任期屆滿為止。','委員有組織章程第十條所定情事者，由主任委員提請理事長解聘。委員得以書面向主任委員請辭。','委員名單異動時，秘書處應即更新本會網站公開資料，並依主管機關規定報請備查。','委員審查酬勞及出席費，依本會審查費收費及審查酬勞支給標準支給。','委員資料由秘書處保存；身分證明、聯絡方式、學歷及證書影本等個人資料不對外公開。','本要點經理事會通過後施行，修正時亦同。'];
+
+const nums='一二三四五六七八九十';
+const cn=i=>i<10?nums[i]:'十'+(i>10?nums[i-11]:'');
+const art=(a,b)=>`<div class="art"><b>${a}</b><span>${b}</span></div>`;
+const tbl=(h,rows)=>`<table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const docs=[
+ {t:'組織章程',d:'任務、組成、會議、迴避與保密，共 23 條。',v:'115.11.08 理事會通過',i:'book',k:'迴避 保密 組成 開會 法定人數 教育訓練 任期',h:()=>charter.map(c=>art(c[0],c[1])).join('')},
+ {t:'委員遴聘及任期管理要點',d:'委員資格、遴選、續聘、補聘與解聘。',v:'115.11.08 理事會通過',i:'users',k:'委員 資格 解聘 續聘',h:()=>appoint.map((p,i)=>art(cn(i)+'、',p)).join('')},
+ {t:'審查費收費及酬勞支給標準',d:'各類案件審查費、退費與委員酬勞。',v:'115.11.08 理事會通過',i:'coin',k:'費用 退費 繳費 酬勞 價格',h:()=>`<p>一、本標準依組織章程第二十一條訂定。</p><h4>二、審查費（新臺幣，元／案）</h4>${tbl(['案件類別','會員','非會員'],fees.map(r=>[r[0],r[1]?f(r[1]):'免收',r[2]?f(r[2]):'免收']).concat([['研究機構委託審查','依契約','依契約']]))}<p style="margin-top:12px">三、送審時為本會有效會員者，適用會員費率。</p><p>四、審查費於送審時繳納，經確認繳費後進行行政審查。</p><p>五、行政審查完成前撤回，或經判定不予受理者，全額退還；已進入審查程序者，不予退還。</p><h4>六、審查酬勞（新臺幣，元）</h4>${tbl(['項目','金額','方式'],[['免除審查判定','500','每案'],['簡易審查','1,000','每案每人'],['一般審查主審','1,500','每案每人'],['審查會議出席費','2,000','每次每人'],['實地訪查','2,000','每次每人'],['諮詢專家書面意見','1,500','每案']])}<p style="margin-top:12px">七、審查費收入專供審查會運作，納入年度預算及決算。</p><p>八、自通過中央目的事業主管機關查核、開始受理審查之日起施行。</p>`},
+ {t:'行政資源及職掌配置',d:'行政組織、檔案保管、資訊安全。',v:'115.11.08 理事會通過',i:'file',k:'行政 執行秘書 資安 檔案 系統',h:()=>`<h4>一、行政組織及職掌</h4>${tbl(['職務','人員','職掌'],[['主任委員','連群','綜理會務、主持會議、核定審查類別、簽署審查結果'],['執行秘書','張育通（秘書長兼任）','SOP 與文件版本管理、會議籌備、主管機關聯繫、查核準備、教育訓練、資訊系統'],['行政承辦人','招募中','收件與行政審查、案件編號、通知、會議紀錄、檔案保管、網站更新'],['行政代理人','執行秘書','行政承辦人請假或出缺時代理']])}<p style="margin-top:12px">執行秘書或行政人員為案件之研究人員時，該案行政作業由代理人辦理，並由主任委員指定之委員督導。</p><h4>二、檔案保管</h4><p>紙本存放於專用上鎖檔案櫃，調閱經執行秘書同意並登記。會議得以實體或視訊召開，視訊須確認委員身分。</p><h4>三、資訊系統及資料安全</h4><ul><li>以本會線上倫理審查系統收件、審查及歸檔。</li><li>帳號分級授權，登入採一次性驗證碼；人員離任當日停用。</li><li>資料每日備份，保存存取及異動紀錄；資安事件由執行秘書通報主任委員並啟動應變。</li><li>會議紀錄分內部完整版及網站公開版，公開版不載個資及計畫機密。</li></ul>`},
+ {t:'研究計畫倫理審查申請書',d:'已整合進線上系統，填寫時自動產生。',v:'線上填寫',i:'send',k:'申請書 表單 同意書 計畫書 送審文件 附件 下載',h:()=>`<p>申請書已整合進線上系統：依研究分流只顯示需要的欄位，送出時自動產生申請書與附件。以下供事前準備。</p><h4>申請書內容</h4><ul><li>計畫基本資料：名稱、主持人、研究期間、收案人數、經費來源、執行地點</li><li>案件屬性：是否為人體試驗或藥品、醫材臨床試驗（本會不受理）、審查類別、研究類型、資料可識別性</li><li>研究對象：類別、易受傷害族群（含緊急情境收案、研究人員之學生或部屬）、招募方式</li><li>研究摘要：目的方法、納入排除、風險利益、資料來源與去識別化、保存銷毀、諮詢申訴管道</li><li>告知同意方式：書面、電子、口頭、法定代理人、申請免除同意</li><li>研究團隊近三年研究倫理教育訓練時數</li><li>計畫主持人聲明與電子簽署</li></ul><h4>建議事先備妥</h4><ul><li>研究計畫書、受試者同意書或免除同意申請</li><li>招募廣告、問卷、訪談大綱等研究工具</li><li>研究人員履歷、倫理訓練證明、利益衝突聲明</li><li>資料來源機構同意文件；多機構研究之各機構同意文件</li></ul><a class="btnp" href="${SYSTEM_URL}" target="_blank" rel="noopener">前往線上系統</a>`},
+ {t:'標準作業程序（SOP）',d:'審查、會議、持續審查、文件管理。',v:'通過後公告',soon:1,i:'book',k:'SOP 作業程序',h:()=>`<p>依章程第十九條，審查會應訂定研究計畫審查、會議運作、持續審查、文件管理等標準作業程序並公開，每年至少檢討一次。各項程序經審查會通過後公告於此。</p>`},
+ {t:'審查會議紀錄（公開版）',d:'不載個資及計畫機密。',v:'開始審查後公告',soon:1,i:'file',k:'會議紀錄',h:()=>`<p>依章程第十八條，審查會議紀錄公開於本站；公開版不載研究對象個資及計畫機密。本會開始審查後，每次會議紀錄確認後公告。</p>`},
+ {t:'衛生福利部備查函',d:'委員名單同意備查，通過查核始得審查。',v:'115.12.08',i:'law',k:'衛福部 公文 備查 查核',h:()=>art('發文','衛生福利部，民國115年12月8日')+art('字號','衛部醫字第1150033467號')+art('主旨','本會人體研究倫理審查委員會委員名單，同意備查。')+art('說明','新設立之審查會須參加衛生福利部委託辦理之查核，通過後始得審查人體研究案件。')+art('依據','醫療法第78–80條、人體研究法、人體試驗管理辦法')},
+ {t:'相關法規',d:'人體研究法及相關子法。',v:'全國法規資料庫',i:'law',k:'法規 人體研究法 個資法 醫療法',h:()=>`<ul><li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176">人體研究法</a></li><li><a href="https://law.moj.gov.tw/Law/LawSearchResult.aspx?ty=ONEBAR&kw=${encodeURIComponent('人體研究倫理審查委員會組織及運作管理辦法')}">人體研究倫理審查委員會組織及運作管理辦法</a></li><li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021">醫療法</a></li><li><a href="https://law.moj.gov.tw/Law/LawSearchResult.aspx?ty=ONEBAR&kw=${encodeURIComponent('人體試驗管理辦法')}">人體試驗管理辦法</a></li><li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021">個人資料保護法</a></li></ul><p style="color:var(--mute);font-size:14px">以全國法規資料庫最新條文為準。</p>`}
+];
+const drawDocs=q=>{const l=docs.map((d,i)=>[d,i]).filter(([d])=>!q||(d.t+d.d+d.k+(d.soon?'':d.h())).includes(q));$('docList').innerHTML=l.length?l.map(([d,i])=>`<button class="doc gl" type="button" data-doc="${i}"><span class="ti">${ic(d.i)}</span><span><b>${d.t}</b><span>${d.d}</span><em class="${d.soon?'soon':''}">${d.v}</em></span></button>`).join(''):'<div class="empty gl">沒有符合的文件</div>'};
+drawDocs('');$('dq').addEventListener('input',e=>drawDocs(e.target.value.trim()));
+
+const M=[['主任委員','連群','男','台灣臨床研究倫理審查學會 理事','o','研究倫理專家'],['委員','郭良基','男','高雄醫學大學附設中和紀念醫院 外傷及重症外科主治醫師','o','法律專家'],['委員','張愛倩','女','亞安管理顧問有限公司 負責人','o','社會公正人士'],['委員','林育秀','女','國立中正大學資訊管理學系 副教授','o','非生物醫學背景'],['委員','陳巧珊','女','國立臺北護理健康大學資訊管理系 助理教授','o','非生物醫學背景'],['委員','林利珍','女','三軍總醫院數位醫療中心 專案管理師','o','醫療專業'],['委員','柳育澤','男','國立中興大學動物科學系 助理教授','i','科學專業'],['委員','陳豐仁','男','新北市政府消防局 分隊長','i','緊急救護專業'],['委員','楊尚樵','男','桃園市政府消防局桃園分隊 小隊長','i','緊急救護專業'],['委員','李佩玲','女','高雄醫學大學附設中和紀念醫院 高級組員','i','醫療專業'],['委員','余珮蓉','女','馬偕醫學大學護理學系 助理教授','o','醫療專業'],['委員','黃資富','男','國立臺灣師範大學 博士後研究員','o','統計專業'],['委員','唐貞綾','女','高雄醫學大學附設中和紀念醫院 外傷及重症外科主治醫師','i','醫療專業'],['委員','蕭力愷','男','新北市政府消防局 大隊長；臺灣警察專科學校 副教授','i','緊急救護專業']];
+const cat={'研究倫理專家':'#7a5af0','法律專家':'#7a5af0','社會公正人士':'#d9467a','非生物醫學背景':'#d9467a','醫療專業':'#1f7fd1','科學專業':'#1f7fd1','統計專業':'#1f7fd1','緊急救護專業':'#e5533d'};
+const mf=[['全部',()=>1],['機構外',m=>m[4]==='o'],['機構內',m=>m[4]==='i'],['非生醫背景',m=>/非生物|法律|社會公正/.test(m[5])],['緊急救護',m=>m[5]==='緊急救護專業'],['醫療與科學',m=>/醫療|科學|統計/.test(m[5])]];
+let mk=0;const drawM=()=>{$('mList').innerHTML=M.filter(mf[mk][1]).map(m=>`<div class="mem gl"><span class="av" style="background:${cat[m[5]]}">${m[1][0]}</span><div><b>${m[1]}</b>${m[0]!=='委員'?`<span class="r">${m[0]}</span>`:''}<p>${m[3]}</p><span class="tg">${m[5]}</span><span class="tg">${m[4]==='o'?'機構外':'機構內'}・${m[2]}</span></div></div>`).join('');[...$('mf').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===mk))};
+$('mf').innerHTML=mf.map(x=>`<button type="button">${x[0]}</button>`).join('');
+$('mf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){mk=[...$('mf').children].indexOf(b);drawM()}});drawM();
+
+const faq=[['現在可以送審了嗎？','還不行。委員名單已獲衛福部同意備查，但依《人體研究法》第 18 條及章程第 22 條，須通過主管機關委託之查核後才能審查。開始受理日期會公告在本站。'],['沒有隸屬任何研究機構，可以送審嗎？','可以。依《人體研究法》第 9、10 條，未隸屬研究機構的研究人員可送本會審查，例如第一線救護人員、獨立研究者。'],['一定要是學會會員嗎？','不需要。會員與非會員都可送審，送審時為有效會員者適用會員費率。'],['社會行為科學或教育研究可以送嗎？','可以。問卷、訪談、焦點團體、觀察等社會行為科學研究，以及課程、模擬、VR 或 AI 教學等教育與訓練介入研究，本會都受理；多數屬免除或簡易審查，實際類別依主管機關公告由審查會判定。'],['哪些研究不能送本會？','醫療法所定之人體試驗，以及藥品、醫療器材臨床試驗，本會不受理，請送具人體試驗審查資格之醫療機構審查會。'],['我的研究屬於免審、簡易還是一般審查？','線上系統會依研究分流資料對照主管機關公告提供建議，最後由審查會判定。救護紀錄表去識別分析、匿名問卷多屬免除或簡易審查；涉及緊急情境收案、易受傷害族群或可直接識別個資者，通常需一般審查。'],['需要紙本或親筆簽名嗎？','不需要。申請、簽署、繳費、補件與審查結果都在線上完成，以手寫簽名在系統內電子簽署。'],['研究團隊需要什麼教育訓練？','申請時需填列研究團隊近三年研究倫理教育訓練時數並檢附證明，可在線上系統個人資料頁上傳。'],['審查通過後還要做什麼？','計畫變更須先送修正案；依核准函頻率提出持續審查；嚴重不良事件、非預期問題或計畫偏差要通報；研究結束提出結案報告。持續審查、結案與通報不收費。'],['研究參與者要怎麼申訴？','請見「聯絡與申訴」。審查會負責研究對象諮詢及申訴，會保密並由主任委員督導處置。']];
+$('faqList').innerHTML=faq.map((q,i)=>`<details id="q${i}"><summary>${q[0]}</summary><div>${q[1]}</div></details>`).join('');
+
+const dd=$('dd'),sd=$('sd');
+const openD=d=>{try{d.showModal()}catch(e){d.setAttribute('open','')}};
+const openDoc=i=>{const d=docs[i];$('ddT').innerHTML=`${d.t}<small>${d.v}</small>`;$('ddB').innerHTML=d.h();if(sd.open)sd.close();openD(dd)};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-doc]');if(t){e.preventDefault();openDoc(+t.dataset.doc)}const o=e.target.closest('[data-open-search]');if(o){openSearch('')}const c=e.target.closest('[data-close]');if(c)c.closest('dialog').close()});
+for(const d of [dd,sd])d.addEventListener('click',e=>{if(e.target===d)d.close()});
+document.querySelector('.sbox').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openSearch('')}});
+
+const idx=[];
+const go=h=>()=>{sd.close();location.hash='';location.hash=h};
+docs.forEach((d,i)=>idx.push({k:'文件',t:d.t,s:d.d,x:d.k+(d.soon?'':d.h().replace(/<[^>]+>/g,' ')),a:()=>openDoc(i)}));
+faq.forEach((q,i)=>idx.push({k:'問答',t:q[0],s:q[1],x:'',a:()=>{sd.close();const el=$('q'+i);el.open=true;el.classList.add('hl');el.scrollIntoView({block:'center'});setTimeout(()=>el.classList.remove('hl'),1800)}}));
+fees.forEach(r=>idx.push({k:'費用',t:r[0],s:r[1]?`會員 ${f(r[1])} 元・非會員 ${f(r[2])} 元`:'免收',x:'費用 價格 多少錢 審查費',a:go('fees')}));
+flow.forEach(s=>idx.push({k:'流程',t:s[0],s:s[1],x:'送審 流程 步驟',a:go('flow')}));
+post.forEach(s=>idx.push({k:'流程',t:s[0],s:s[1],x:'核准後',a:go('flow')}));
+M.forEach(m=>idx.push({k:'委員',t:`${m[1]}（${m[5]}）`,s:m[3],x:'委員 名單',a:go('members')}));
+scope.forEach(c=>idx.push({k:'範圍',t:c[1],s:c[3],x:'受理 範圍 可以送 社會科學 行為科學 教育 介入 問卷 訪談',a:go('scope')}));
+idx.push({k:'範圍',t:'不受理：人體試驗、藥品及醫材臨床試驗',s:'請送具人體試驗審查資格之醫療機構審查會',x:'不受理 臨床試驗 藥品 醫材',a:go('scope')});
+idx.push({k:'聯絡',t:'研究參與者諮詢與申訴',s:'申訴專線申請中，目前請以電話或 Email 聯絡行政窗口',x:'申訴 撤回同意 抱怨 參與者 受試者 電話 email',a:go('contact')});
+idx.push({k:'系統',t:'前往線上送審系統',s:'註冊、填寫、簽署、繳費、查進度',x:'登入 註冊 送審 進度 系統 申請',a:()=>window.open(SYSTEM_URL,'_blank','noopener')});
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hl=(s,q)=>{s=esc(s);if(!q)return s;const e=esc(q);return s.split(e).join(`<mark>${e}</mark>`)};
+const sugg=['審查費','免審','教育介入','同意書','退費','結案','迴避','申訴','教育訓練'];
+$('hot').innerHTML=sugg.slice(0,5).map(s=>`<button type="button" data-q="${s}">${s}</button>`).join('');
+$('hot').addEventListener('click',e=>{const b=e.target.closest('button');if(b)openSearch(b.dataset.q)});
+let cur=[],sel=0;
+const run=()=>{const q=$('sq').value.trim();
+  if(!q){cur=[];$('sr').innerHTML=`<p style="padding:10px 12px;color:var(--mute);font-size:14px">熱門搜尋</p><div class="chips" style="justify-content:flex-start;padding:0 12px 12px">${sugg.map(s=>`<button type="button" data-q="${s}">${s}</button>`).join('')}</div>`;return}
+  const ws=q.split(/\s+/);cur=idx.map(r=>{const T=r.t+r.s,A=T+r.x;if(!ws.every(w=>A.includes(w)))return null;return [r,(r.t.includes(q)?3:0)+(T.includes(q)?2:0)+(r.k==='問答'?1:0)]}).filter(Boolean).sort((a,b)=>b[1]-a[1]).slice(0,12).map(x=>x[0]);sel=0;
+  $('sr').innerHTML=cur.length?cur.map((r,i)=>`<button class="res${i?'':' sel'}" type="button" data-i="${i}"><span class="k">${r.k}</span><span><b>${hl(r.t,q)}</b><span>${hl(r.s,q)}</span></span></button>`).join(''):`<p style="padding:18px 12px;color:var(--mute)">找不到「${esc(q)}」。試試其他關鍵字，或直接聯絡行政窗口。</p>`};
+$('sq').addEventListener('input',run);
+$('sr').addEventListener('click',e=>{const q=e.target.closest('[data-q]');if(q){$('sq').value=q.dataset.q;run();$('sq').focus();return}const b=e.target.closest('.res');if(b)cur[+b.dataset.i].a()});
+$('sq').addEventListener('keydown',e=>{const rs=[...$('sr').querySelectorAll('.res')];if(!rs.length)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+rs.length)%rs.length;rs.forEach((r,i)=>r.classList.toggle('sel',i===sel));rs[sel].scrollIntoView({block:'nearest'})}if(e.key==='Enter'){e.preventDefault();cur[sel].a()}});
+function openSearch(q){$('sq').value=q;run();openD(sd);setTimeout(()=>$('sq').focus(),30)}
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!sd.open&&!dd.open){e.preventDefault();openSearch('')}});
+
+const secs=['top','scope','flow','fees','docs','members','faq','contact'].map(id=>$(id));
+const so=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){const id=en.target.id;document.querySelectorAll('.links a,.toc a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));document.querySelectorAll('.tabbar [data-t]').forEach(a=>a.classList.toggle('on',a.dataset.t===id))}},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>so.observe(s));
+}
+</script>
+</body>
+</html>
